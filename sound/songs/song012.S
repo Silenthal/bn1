@@ -2593,7 +2593,7 @@ global_label mus_electrical_crisis
     .byte 0
     .byte 0
     .byte 163
-    .word ToneData_0809fb54
+    .word voicegroup022
     .word Track_080AA144
     .word Track_080AA3B3
     .word Track_080AAA23

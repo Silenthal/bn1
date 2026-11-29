@@ -2642,7 +2642,7 @@ global_label mus_end_roll
     .byte 0
     .byte 0
     .byte 163
-    .word ToneData_080a03dc
+    .word voicegroup029
     .word Track_080AF1E0
     .word Track_080AF46A
     .word Track_080AF793

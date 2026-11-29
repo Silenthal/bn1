@@ -984,7 +984,7 @@ global_label mus_suspicious_mood
     .byte 0
     .byte 0
     .byte 163
-    .word ToneData_0809f2c0
+    .word voicegroup013
     .word Track_080A4AD0
     .word Track_080A4C52
     .word Track_080A4D5C

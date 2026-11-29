@@ -2460,7 +2460,7 @@ global_label mus_fire_field
     .byte 0
     .byte 0
     .byte 163
-    .word ToneData_0809f458
+    .word voicegroup016
     .word Track_080A55CC
     .word Track_080A59C9
     .word Track_080A5D91

@@ -2275,7 +2275,7 @@ global_label mus_hour_of_fate
     .byte 0
     .byte 0
     .byte 163
-    .word ToneData_0809f788
+    .word voicegroup019
     .word Track_080A7F58
     .word Track_080A81BF
     .word Track_080A848D

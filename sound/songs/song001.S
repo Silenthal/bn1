@@ -1999,7 +1999,7 @@ global_label mus_home_town
     .byte 0
     .byte 0
     .byte 163
-    .word ToneData_0809f0d4
+    .word voicegroup011
     .word Track_080A3960
     .word Track_080A3D26
     .word Track_080A3FD9

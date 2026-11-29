@@ -1330,7 +1330,7 @@ global_label mus_cold_and_silent
     .byte 0
     .byte 0
     .byte 173
-    .word ToneData_0809f86c
+    .word voicegroup020
     .word Track_080A8E18
     .word Track_080A8FB4
     .word Track_080A912F

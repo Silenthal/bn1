@@ -18,5 +18,5 @@ global_label mus_transmission
     .byte 0
     .byte 0
     .byte 163
-    .word ToneData_0809f44c
+    .word voicegroup015
     .word Track_080A55AC

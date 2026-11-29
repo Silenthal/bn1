@@ -2903,7 +2903,7 @@ global_label mus_vs_life_virus
     .byte 0
     .byte 0
     .byte 163
-    .word ToneData_080a0088
+    .word voicegroup026
     .word Track_080AD88C
     .word Track_080ADCB5
     .word Track_080AE228

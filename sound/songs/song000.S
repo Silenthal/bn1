@@ -1638,7 +1638,7 @@ global_label mus_title
     .byte 0
     .byte 0
     .byte 163
-    .word ToneData_0809ef60
+    .word voicegroup010
     .word Track_080A2F38
     .word Track_080A320B
     .word Track_080A3383

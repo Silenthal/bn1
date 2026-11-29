@@ -2375,7 +2375,7 @@ global_label mus_internet
     .byte 0
     .byte 0
     .byte 163
-    .word ToneData_0809f560
+    .word voicegroup017
     .word Track_080A6538
     .word Track_080A67DB
     .word Track_080A6B44

@@ -1722,7 +1722,7 @@ global_label mus_red_or_blue
     .byte 0
     .byte 0
     .byte 163
-    .word ToneData_0809f9f8
+    .word voicegroup021
     .word Track_080A96A0
     .word Track_080A9A1A
     .word Track_080A9B8B

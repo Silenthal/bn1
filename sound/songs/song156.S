@@ -23,5 +23,5 @@ global_label SongHeader_08160A54
     .byte 0
     .byte 64
     .byte 0
-    .word ToneData_080a0a60
+    .word voicegroup156
     .word Track_08160A38

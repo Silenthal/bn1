@@ -15,5 +15,5 @@ global_label se_battle_hitconfirm
     .byte 0
     .byte 128
     .byte 0
-    .word ToneData_080a07f0
+    .word voicegroup111
     .word Track_080B7224

@@ -1585,7 +1585,7 @@ global_label mus_void
     .byte 0
     .byte 0
     .byte 163
-    .word ToneData_0809fcc8
+    .word voicegroup023
     .word Track_080AB1D0
     .word Track_080AB48C
     .word Track_080AB612

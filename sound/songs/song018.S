@@ -328,7 +328,7 @@ global_label mus_game_over
     .byte 0
     .byte 0
     .byte 163
-    .word ToneData_080a02d4
+    .word voicegroup028
     .word Track_080AEFFC
     .word Track_080AF02E
     .word Track_080AF05B

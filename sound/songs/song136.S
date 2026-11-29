@@ -25,5 +25,5 @@ global_label SongHeader_080BDFB4
     .byte 0
     .byte 64
     .byte 0
-    .word ToneData_080a094c
+    .word voicegroup136
     .word Track_080BDF94

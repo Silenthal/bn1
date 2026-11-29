@@ -707,7 +707,7 @@ global_label mus_winner
     .byte 0
     .byte 0
     .byte 163
-    .word ToneData_080a01cc
+    .word voicegroup027
     .word Track_080AEB38
     .word Track_080AEC4A
     .word Track_080AED03

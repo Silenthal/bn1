@@ -570,7 +570,7 @@ global_label mus_in_the_room
     .byte 0
     .byte 0
     .byte 163
-    .word ToneData_0809f1d0
+    .word voicegroup012
     .word Track_080A472C
     .word Track_080A47F7
     .word Track_080A48CB

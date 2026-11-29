@@ -2380,7 +2380,7 @@ global_label mus_net_battle
     .byte 0
     .byte 0
     .byte 163
-    .word ToneData_0809ff38
+    .word voicegroup025
     .word Track_080AC990
     .word Track_080ACCB6
     .word Track_080AD25A

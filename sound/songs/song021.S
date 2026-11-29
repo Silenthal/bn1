@@ -826,7 +826,7 @@ global_label mus_loser
     .byte 0
     .byte 0
     .byte 163
-    .word ToneData_080a0640
+    .word voicegroup031
     .word Track_080B0AD0
     .word Track_080B0BE1
     .word Track_080B0CDD

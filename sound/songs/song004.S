@@ -712,7 +712,7 @@ global_label mus_incident
     .byte 0
     .byte 0
     .byte 163
-    .word ToneData_0809f380
+    .word voicegroup014
     .word Track_080A50D8
     .word Track_080A5228
     .word Track_080A5368

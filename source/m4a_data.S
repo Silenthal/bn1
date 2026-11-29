@@ -3,7 +3,7 @@
     .include "macros.inc"
     .include "macros/music_voice.inc"
 
-
+song_detail_table:
     .short 0x0A, 0x78
     .short 0x0B, 0x78 
     .short 0x0C, 0x78 
@@ -243,40 +243,40 @@
     .short 0xEC, 0x7F
     .short 0xED, 0x7F 
 
-instrumentList:
-    .word ToneData_0809ec18
-    .word ToneData_0809ed44
-    .word ToneData_0809ed8c
-    .word ToneData_0809edb0
-    .word ToneData_0809eec4
-    .word ToneData_0809eedc
-    .word ToneData_0809eef4
-    .word ToneData_0809ef48
+vgroupTable:
+    .word voicegroup000
+    .word voicegroup001
+    .word voicegroup002
+    .word voicegroup003
+    .word voicegroup004
+    .word voicegroup005
+    .word voicegroup006
+    .word voicegroup007
     .word 0
     .word 0
-    .word ToneData_0809ef60
-    .word ToneData_0809f0d4
-    .word ToneData_0809f1d0
-    .word ToneData_0809f2c0
-    .word ToneData_0809f380
-    .word ToneData_0809f44c
-    .word ToneData_0809f458
-    .word ToneData_0809f560
-    .word ToneData_0809f668
-    .word ToneData_0809f788
-    .word ToneData_0809f86c
-    .word ToneData_0809f9f8
-    .word ToneData_0809fb54
-    .word ToneData_0809fcc8
-    .word ToneData_0809fde8
-    .word ToneData_0809ff38
-    .word ToneData_080a0088
-    .word ToneData_080a01cc
-    .word ToneData_080a02d4
-    .word ToneData_080a03dc
-    .word ToneData_080a0544
-    .word ToneData_080a0640
-    .word ToneData_080a0748
+    .word voicegroup010
+    .word voicegroup011
+    .word voicegroup012
+    .word voicegroup013
+    .word voicegroup014
+    .word voicegroup015
+    .word voicegroup016
+    .word voicegroup017
+    .word voicegroup018
+    .word voicegroup019
+    .word voicegroup020
+    .word voicegroup021
+    .word voicegroup022
+    .word voicegroup023
+    .word voicegroup024
+    .word voicegroup025
+    .word voicegroup026
+    .word voicegroup027
+    .word voicegroup028
+    .word voicegroup029
+    .word voicegroup030
+    .word voicegroup031
+    .word voicegroup032
     .word 0
     .word 0
     .word 0
@@ -344,154 +344,154 @@ instrumentList:
     .word 0
     .word 0
     .word 0
-    .word ToneData_080a0754
-    .word ToneData_080a0778
-    .word ToneData_080a0784
-    .word ToneData_080a0790
-    .word ToneData_080a079c
-    .word ToneData_080a07a8
-    .word ToneData_080a07b4
-    .word ToneData_080a07c0
-    .word ToneData_080a07cc
-    .word ToneData_080a07d8
-    .word ToneData_080a07e4
-    .word ToneData_080a07f0
-    .word ToneData_080a07fc
-    .word ToneData_080a0808
-    .word ToneData_080a0814
-    .word ToneData_080a082c
-    .word ToneData_080a0844
-    .word ToneData_080a0850
-    .word ToneData_080a085c
-    .word ToneData_080a0868
-    .word ToneData_080a0874
-    .word ToneData_080a0880
-    .word ToneData_080a088c
-    .word ToneData_080a0898
-    .word ToneData_080a08a4
-    .word ToneData_080a08b0
-    .word ToneData_080a08bc
-    .word ToneData_080a08c8
-    .word ToneData_080a08d4
-    .word ToneData_080a08e0
-    .word ToneData_080a08f8
-    .word ToneData_080a0904
-    .word ToneData_080a0910
+    .word voicegroup100
+    .word voicegroup101
+    .word voicegroup102
+    .word voicegroup103
+    .word voicegroup104
+    .word voicegroup105
+    .word voicegroup106
+    .word voicegroup107
+    .word voicegroup108
+    .word voicegroup109
+    .word voicegroup110
+    .word voicegroup111
+    .word voicegroup112
+    .word voicegroup113
+    .word voicegroup114
+    .word voicegroup115
+    .word voicegroup116
+    .word voicegroup117
+    .word voicegroup118
+    .word voicegroup119
+    .word voicegroup120
+    .word voicegroup121
+    .word voicegroup122
+    .word voicegroup123
+    .word voicegroup124
+    .word voicegroup125
+    .word voicegroup126
+    .word voicegroup127
+    .word voicegroup128
+    .word voicegroup129
+    .word voicegroup130
+    .word voicegroup131
+    .word voicegroup132
 
 voicegroup_809ea74:
-    .word ToneData_080a0928
-    .word ToneData_080a0934
-    .word ToneData_080a0940
-    .word ToneData_080a094c
-    .word ToneData_080a0958
-    .word ToneData_080a0964
-    .word ToneData_080a0970
-    .word ToneData_080a0988
-    .word ToneData_080a09a0
-    .word ToneData_080a09ac
-    .word ToneData_080a09c4
-    .word ToneData_080a09d0
-    .word ToneData_080a09dc
-    .word ToneData_080a09e8
-    .word ToneData_080a09f4
-    .word ToneData_080a0a00
-    .word ToneData_080a0a0c
-    .word ToneData_080a0a18
-    .word ToneData_080a0a24
-    .word ToneData_080a0a30
-    .word ToneData_080a0a3c
-    .word ToneData_080a0a48
-    .word ToneData_080a0a54
-    .word ToneData_080a0a60
-    .word ToneData_080a0a6c
-    .word ToneData_080a0a78
-    .word ToneData_080a0a84
-    .word ToneData_080a0aa8
-    .word ToneData_080a0ab4
-    .word ToneData_080a0ac0
+    .word voicegroup133
+    .word voicegroup134
+    .word voicegroup135
+    .word voicegroup136
+    .word voicegroup137
+    .word voicegroup138
+    .word voicegroup139
+    .word voicegroup140
+    .word voicegroup141
+    .word voicegroup142
+    .word voicegroup143
+    .word voicegroup144
+    .word voicegroup145
+    .word voicegroup146
+    .word voicegroup147
+    .word voicegroup148
+    .word voicegroup149
+    .word voicegroup150
+    .word voicegroup151
+    .word voicegroup152
+    .word voicegroup153
+    .word voicegroup154
+    .word voicegroup155
+    .word voicegroup156
+    .word voicegroup157
+    .word voicegroup158
+    .word voicegroup159
+    .word voicegroup160
+    .word voicegroup161
+    .word voicegroup162
 
 voicegroup_809eaec:
-    .word ToneData_080a0acc
-    .word ToneData_080a0ad8
-    .word ToneData_080a0ae4
-    .word ToneData_080a0af0
-    .word ToneData_080a0afc
-    .word ToneData_080a0b08
-    .word ToneData_080a0b14
-    .word ToneData_080a0b20
-    .word ToneData_080a0b2c
-    .word ToneData_080a0b38
-    .word ToneData_080a0b44
-    .word ToneData_080a0b50
-    .word ToneData_080a0b5c
-    .word ToneData_080a0b74
-    .word ToneData_080a0b80
-    .word ToneData_080a0b8c
-    .word ToneData_080a0b98
-    .word ToneData_080a0ba4
-    .word ToneData_080a0bb0
-    .word ToneData_080a0bbc
-    .word ToneData_080a0bc8
-    .word ToneData_080a0bd4
-    .word ToneData_080a0be0
-    .word ToneData_080a0bec
-    .word ToneData_080a0bf8
-    .word ToneData_080a0c04
-    .word ToneData_080a0c10
-    .word ToneData_080a0c1c
-    .word ToneData_080a0c28
-    .word ToneData_080a0c34
-    .word ToneData_080a0c40
-    .word ToneData_080a0c4c
-    .word ToneData_080a0c58
-    .word ToneData_080a0c64
-    .word ToneData_080a0c70
-    .word ToneData_080a0c7c
-    .word ToneData_080a0c88
-    .word ToneData_080a0c94
-    .word ToneData_080a0ca0
+    .word voicegroup163
+    .word voicegroup164
+    .word voicegroup165
+    .word voicegroup166
+    .word voicegroup167
+    .word voicegroup168
+    .word voicegroup169
+    .word voicegroup170
+    .word voicegroup171
+    .word voicegroup172
+    .word voicegroup173
+    .word voicegroup174
+    .word voicegroup175
+    .word voicegroup176
+    .word voicegroup177
+    .word voicegroup178
+    .word voicegroup179
+    .word voicegroup180
+    .word voicegroup181
+    .word voicegroup182
+    .word voicegroup183
+    .word voicegroup184
+    .word voicegroup185
+    .word voicegroup186
+    .word voicegroup187
+    .word voicegroup188
+    .word voicegroup189
+    .word voicegroup190
+    .word voicegroup191
+    .word voicegroup192
+    .word voicegroup193
+    .word voicegroup194
+    .word voicegroup195
+    .word voicegroup196
+    .word voicegroup197
+    .word voicegroup198
+    .word voicegroup199
+    .word voicegroup200
+    .word voicegroup201
 
 voicegroup_809eb88:
-    .word ToneData_080a0cac
-    .word ToneData_080a0cb8
-    .word ToneData_080a0cc4
-    .word ToneData_080a0cd0
-    .word ToneData_080a0ce8
-    .word ToneData_080a0cf4
-    .word ToneData_080a0d00
-    .word ToneData_080a0d0c
-    .word ToneData_080a0d18
-    .word ToneData_080a0d24
-    .word ToneData_080a0d30
-    .word ToneData_080a0d3c
-    .word ToneData_080a0d48
-    .word ToneData_080a0d54
-    .word ToneData_080a0d60
-    .word ToneData_080a0d6c
-    .word ToneData_080a0d78
-    .word ToneData_080a0d84
-    .word ToneData_080a0d90
-    .word ToneData_080a0d9c
-    .word ToneData_080a0da8
-    .word ToneData_080a0db4
-    .word ToneData_080a0dc0
-    .word ToneData_080a0dcc
-    .word ToneData_080a0dd8
-    .word ToneData_080a0de4
-    .word ToneData_080a0df0
-    .word ToneData_080a0dfc
-    .word ToneData_080a0e08
-    .word ToneData_080a0e14
-    .word ToneData_080a0e2c
-    .word ToneData_080a0e38
-    .word ToneData_080a0e44
+    .word voicegroup202
+    .word voicegroup203
+    .word voicegroup204
+    .word voicegroup205
+    .word voicegroup206
+    .word voicegroup207
+    .word voicegroup208
+    .word voicegroup209
+    .word voicegroup210
+    .word voicegroup211
+    .word voicegroup212
+    .word voicegroup213
+    .word voicegroup214
+    .word voicegroup215
+    .word voicegroup216
+    .word voicegroup217
+    .word voicegroup218
+    .word voicegroup219
+    .word voicegroup220
+    .word voicegroup221
+    .word voicegroup222
+    .word voicegroup223
+    .word voicegroup224
+    .word voicegroup225
+    .word voicegroup226
+    .word voicegroup227
+    .word voicegroup228
+    .word voicegroup229
+    .word voicegroup230
+    .word voicegroup231
+    .word voicegroup232
+    .word voicegroup233
+    .word voicegroup234
 
 voicegroup_809ec0c:
-    .word ToneData_080a0e5c
-    .word ToneData_080a0e68
-    .word ToneData_080a0e74
+    .word voicegroup235
+    .word voicegroup236
+    .word voicegroup237
 
-global_label ToneData_0809ec18
+global_label voicegroup000
     voice_directsound_no_resample Cn3, 192, WaveData_A19D8
 
 global_label ToneData_0809ec24
@@ -520,7 +520,7 @@ global_label ToneData_0809ec24
     voice_directsound_no_resample Cn3, 132, WaveData_BF2AC
     voice_directsound_no_resample Cn3, 252, WaveData_C37A8
 
-global_label ToneData_0809ed44
+global_label voicegroup001
     voice_directsound Cn3, 142, WaveData_B4AA0
     voice_directsound Cn3, 132, WaveData_B4EDC
     voice_directsound Fn3, 132, WaveData_B4EDC
@@ -528,12 +528,12 @@ global_label ToneData_0809ed44
     voice_directsound Cn3, 252, WaveData_B4EDC
     voice_directsound Fn3, 252, WaveData_B4EDC
 
-global_label ToneData_0809ed8c
+global_label voicegroup002
     voice_directsound Gn2, 148, WaveData_D81C4
     voice_directsound Cn3, 192, WaveData_D81C4
     voice_directsound En3, 236, WaveData_D81C4
 
-global_label ToneData_0809edb0
+global_label voicegroup003
     voice_directsound Gn3, 232, WaveData_B5E3C
     voice_directsound_no_resample Cn3, 192, WaveData_B6278
     voice_directsound Cn3, 192, WaveData_B6674
@@ -558,15 +558,15 @@ global_label ToneData_0809edb0
     voice_directsound_no_resample Cn3, 162, WaveData_B9358
     voice_directsound_no_resample Cn3, 222, WaveData_B9358
 
-global_label ToneData_0809eec4
+global_label voicegroup004
     voice_directsound Cn3, 0, WaveData_D371C
     voice_directsound Cn3, 0, WaveData_D4268
 
-global_label ToneData_0809eedc
+global_label voicegroup005
     voice_directsound Cn3, 0, WaveData_B73C8
     voice_directsound Cn3, 0, WaveData_D5040
 
-global_label ToneData_0809eef4
+global_label voicegroup006
     voice_directsound Cn3, 142, WaveData_BACEC
     voice_directsound Cn3, 242, WaveData_BACEC
     voice_directsound Cn3, 142, WaveData_BB948
@@ -575,11 +575,11 @@ global_label ToneData_0809eef4
     voice_directsound Cn3, 242, WaveData_BC5BC
     voice_directsound Cn3, 192, WaveData_BC5BC
 
-global_label ToneData_0809ef48
+global_label voicegroup007
     voice_directsound Cn3, 0, WaveData_BEA6C
     voice_directsound Cn3, 0, WaveData_D4268
 
-global_label ToneData_0809ef60
+global_label voicegroup010
     voice_keysplit_alt voicegroup_809ea74
     voice_default
     voice_square_2 Cn3, 0, 2, 0, 0, 11, 1
@@ -612,7 +612,7 @@ global_label ToneData_0809ef60
     voice_default
     voice_directsound Cn3, 0, WaveData_C4E7C
 
-global_label ToneData_0809f0d4
+global_label voicegroup011
     voice_keysplit_alt voicegroup_809ea74
     voice_square_1 Cn3, 0, 0, 3, 0, 0, 11, 1
     voice_default
@@ -635,7 +635,7 @@ global_label ToneData_0809f0d4
     voice_square_2 Cn3, 0, 2, 0, 0, 11, 1
     voice_directsound Cn3, 0, WaveData_D4268
 
-global_label ToneData_0809f1d0
+global_label voicegroup012
     voice_keysplit_alt voicegroup_809ea74
     voice_square_1 Cn3, 0, 0, 3, 0, 0, 11, 1
     voice_default
@@ -657,7 +657,7 @@ global_label ToneData_0809f1d0
     voice_keysplit_alt voicegroup_809eaec
     voice_square_2 Cn3, 0, 2, 0, 0, 11, 1
 
-global_label ToneData_0809f2c0
+global_label voicegroup013
     voice_keysplit_alt voicegroup_809ea74
     voice_default
     voice_square_1 Cn3, 0, 0, 2, 0, 0, 11, 1
@@ -675,7 +675,7 @@ global_label ToneData_0809f2c0
     voice_programmable_wave Cn3, 0, wav_square_37_5, 0, 0, 12, 1
     voice_directsound Cn3, 0, WaveData_D4268, 8, 0, 255, 0
 
-global_label ToneData_0809f380
+global_label voicegroup014
     voice_keysplit_alt voicegroup_809ea74
     voice_default
     voice_square_1 Cn3, 0, 0, 2, 0, 0, 11, 1
@@ -694,10 +694,10 @@ global_label ToneData_0809f380
     voice_programmable_wave Cn3, 0, wav_square_50, 0, 0, 12, 0
     voice_directsound Cn3, 0, WaveData_BDFDC
 
-global_label ToneData_0809f44c
+global_label voicegroup015
     voice_directsound_no_resample Cn3, 0, WaveData_C9A70
 
-global_label ToneData_0809f458
+global_label voicegroup016
     voice_keysplit_alt voicegroup_809ea74
     voice_default
     voice_square_1 Cn3, 0, 0, 2, 0, 1, 11, 1
@@ -721,7 +721,7 @@ global_label ToneData_0809f458
     voice_directsound Cn3, 0, WaveData_C6D6C
     voice_directsound Cn3, 0, WaveData_D4268
 
-global_label ToneData_0809f560
+global_label voicegroup017
     voice_keysplit_alt voicegroup_809ea74
     voice_square_1 Cn3, 0, 0, 3, 0, 0, 11, 1
     voice_default
@@ -743,9 +743,9 @@ global_label ToneData_0809f560
     voice_default
     voice_default
     voice_directsound Cn3, 0, WaveData_BDFDC
-    voice_keysplit ToneData_0809eec4, ToneData_080a0e5c
+    voice_keysplit voicegroup004, keysplit_t000
 
-global_label ToneData_0809f668
+global_label voicegroup018
     voice_default
     voice_square_1 Cn3, 0, 0, 2, 0, 0, 14, 0
     voice_default
@@ -771,7 +771,7 @@ global_label ToneData_0809f668
     voice_directsound Cn3, 0, WaveData_B9B8C, 17, 0, 255, 153
     voice_keysplit_alt voicegroup_809ec0c
 
-global_label ToneData_0809f788
+global_label voicegroup019
     voice_keysplit_alt voicegroup_809ea74
     voice_square_1 Cn3, 0, 0, 2, 0, 0, 11, 1
     voice_default
@@ -788,11 +788,11 @@ global_label ToneData_0809f788
     voice_default
     voice_default
     voice_programmable_wave Cn3, 0, wav_square_50, 0, 0, 12, 0
-    voice_keysplit ToneData_0809ef48, ToneData_080a0e5c
+    voice_keysplit voicegroup007, keysplit_t000
     voice_default
     voice_keysplit_alt voicegroup_809eaec
 
-global_label ToneData_0809f86c
+global_label voicegroup020
     voice_keysplit_alt voicegroup_809ea74
     voice_default
     voice_square_1 Cn3, 0, 0, 2, 0, 0, 11, 1
@@ -827,7 +827,7 @@ global_label ToneData_0809f86c
     voice_directsound Cn3, 0, WaveData_B13C4
     voice_directsound Cn3, 0, WaveData_B2B44
 
-global_label ToneData_0809f9f8
+global_label voicegroup021
     voice_keysplit_alt voicegroup_809ea74
     voice_square_1 Cn3, 0, 0, 3, 0, 0, 11, 1
     voice_default
@@ -858,7 +858,7 @@ global_label ToneData_0809f9f8
     voice_default
     voice_directsound Cn3, 0, WaveData_C6768
 
-global_label ToneData_0809fb54
+global_label voicegroup022
     voice_keysplit_alt voicegroup_809ea74
     voice_square_1 Cn3, 0, 0, 3, 0, 0, 11, 1
     voice_default
@@ -891,7 +891,7 @@ global_label ToneData_0809fb54
     voice_default
     voice_directsound Cn3, 0, WaveData_C4E7C
 
-global_label ToneData_0809fcc8
+global_label voicegroup023
     voice_keysplit_alt voicegroup_809ea74
     voice_square_1 Cn3, 0, 0, 3, 0, 0, 11, 1
     voice_default
@@ -917,7 +917,7 @@ global_label ToneData_0809fcc8
     voice_default
     voice_keysplit_alt voicegroup_809eb88
 
-global_label ToneData_0809fde8
+global_label voicegroup024
     voice_keysplit_alt voicegroup_809ea74
     voice_square_1 Cn3, 0, 0, 3, 0, 0, 11, 1
     voice_default
@@ -947,7 +947,7 @@ global_label ToneData_0809fde8
     voice_default
     voice_directsound Cn3, 0, WaveData_D2CB4
 
-global_label ToneData_0809ff38
+global_label voicegroup025
     voice_keysplit_alt voicegroup_809ea74
     voice_square_1 Cn3, 0, 0, 3, 0, 0, 11, 1
     voice_default
@@ -977,7 +977,7 @@ global_label ToneData_0809ff38
     voice_default
     voice_directsound Cn3, 0, WaveData_D2CB4
 
-global_label ToneData_080a0088
+global_label voicegroup026
     voice_keysplit_alt voicegroup_809ea74
     voice_square_1 Cn3, 0, 0, 3, 0, 0, 11, 1
     voice_default
@@ -1004,9 +1004,9 @@ global_label ToneData_080a0088
     voice_directsound Cn3, 0, WaveData_BD238
     voice_default
     voice_default
-    voice_keysplit ToneData_0809eedc, keysplit_a0eb0
+    voice_keysplit voicegroup005, keysplit_t001
 
-global_label ToneData_080a01cc
+global_label voicegroup027
     voice_keysplit_alt voicegroup_809ea74
     voice_square_1 Cn3, 0, 0, 3, 0, 0, 11, 1
     voice_default
@@ -1030,7 +1030,7 @@ global_label ToneData_080a01cc
     voice_default
     voice_directsound Cn3, 0, WaveData_D4268
 
-global_label ToneData_080a02d4
+global_label voicegroup028
     voice_keysplit_alt voicegroup_809ea74
     voice_default
     voice_square_1 Cn3, 0, 0, 2, 0, 0, 11, 1
@@ -1054,7 +1054,7 @@ global_label ToneData_080a02d4
     voice_directsound Cn3, 0, WaveData_C6D6C
     voice_directsound Cn3, 0, WaveData_D4268
 
-global_label ToneData_080a03dc
+global_label voicegroup029
     voice_keysplit_alt voicegroup_809ea74
     voice_default
     voice_square_1 Cn3, 0, 0, 2, 0, 0, 11, 1
@@ -1086,7 +1086,7 @@ global_label ToneData_080a03dc
     voice_default
     voice_directsound Cn3, 0, WaveData_C7AB0
 
-global_label ToneData_080a0544
+global_label voicegroup030
     voice_keysplit_alt voicegroup_809ea74
     voice_square_1 Cn3, 0, 0, 3, 0, 0, 11, 1
     voice_default
@@ -1109,7 +1109,7 @@ global_label ToneData_080a0544
     voice_square_2 Cn3, 0, 2, 0, 0, 11, 1
     voice_directsound Cn3, 0, WaveData_BDFDC
 
-global_label ToneData_080a0640
+global_label voicegroup031
     voice_keysplit_alt voicegroup_809ea74
     voice_default
     voice_square_1 Cn3, 0, 0, 2, 0, 0, 11, 1
@@ -1133,453 +1133,445 @@ global_label ToneData_080a0640
     voice_directsound Cn3, 0, WaveData_C6D6C
     voice_directsound Cn3, 0, WaveData_D4268
 
-global_label ToneData_080a0748
+global_label voicegroup032
     voice_directsound_no_resample Cn3, 0, WaveData_11D7E4
 
-global_label ToneData_080a0754
+global_label voicegroup100
     voice_square_1_alt Cn3, 0, 0, 1, 0, 2, 0, 0
     voice_square_2_alt Cn3, 0, 1, 0, 2, 0, 0
     voice_programmable_wave_alt Cn3, 0, wav_square_25, 0, 4, 0, 0
 
-global_label ToneData_080a0778
+global_label voicegroup101
     voice_directsound_no_resample Cn3, 0, WaveData_12AADC
 
-global_label ToneData_080a0784
+global_label voicegroup102
     voice_square_1_alt Cn3, 0, 0, 2, 0, 1, 0, 0
 
-global_label ToneData_080a0790
+global_label voicegroup103
     voice_square_1_alt Cn3, 0, 0, 2, 0, 1, 0, 0
 
-global_label ToneData_080a079c
+global_label voicegroup104
     voice_square_1_alt Cn3, 0, 0, 2, 0, 1, 0, 0
 
-global_label ToneData_080a07a8
+global_label voicegroup105
     voice_square_1_alt Cn3, 0, 0, 1, 0, 1, 0, 0
 
-global_label ToneData_080a07b4
+global_label voicegroup106
     voice_square_1_alt Cn3, 0, 0, 1, 0, 1, 0, 0
 
-global_label ToneData_080a07c0
+global_label voicegroup107
     voice_square_1_alt Cn3, 0, 0, 1, 0, 1, 0, 0
 
-global_label ToneData_080a07cc
+global_label voicegroup108
     voice_square_1_alt Cn3, 0, 0, 0
 
-global_label ToneData_080a07d8
+global_label voicegroup109
     voice_square_1_alt Cn3, 0, 0, 1, 0, 1, 0, 0
 
-global_label ToneData_080a07e4
+global_label voicegroup110
     voice_square_1_alt Cn3, 0, 31, 0, 0, 1, 0, 0
 
-global_label ToneData_080a07f0
+global_label voicegroup111
     voice_directsound_no_resample Cn3, 0, WaveData_10A27C
 
-global_label ToneData_080a07fc
+global_label voicegroup112
     voice_noise_alt Cn3, 0, 0, 0, 2, 0, 0
 
-global_label ToneData_080a0808
+global_label voicegroup113
     voice_directsound_no_resample Cn3, 0, WaveData_FE9B4
 
-global_label ToneData_080a0814
+global_label voicegroup114
     voice_square_1_alt Cn3, 0, 23, 2, 1, 0, 15, 0
     voice_square_1_alt Cn3, 0, 23, 1
 
-global_label ToneData_080a082c
+global_label voicegroup115
     voice_square_1_alt Cn3, 0, 31, 0
     voice_square_2_alt Cn3, 0, 0
 
-global_label ToneData_080a0844
+global_label voicegroup116
     voice_directsound_no_resample Cn3, 0, WaveData_F674C
 
-global_label ToneData_080a0850
+global_label voicegroup117
     voice_noise_alt Cn3, 0, 0, 1, 1, 0, 0
 
-global_label ToneData_080a085c
+global_label voicegroup118
     voice_noise_alt Cn3, 0, 1, 0, 2, 0, 0
 
-global_label ToneData_080a0868
+global_label voicegroup119
     voice_square_1_alt Cn3, 0, 23, 2, 1, 1, 0, 0
 
-global_label ToneData_080a0874
+global_label voicegroup120
     voice_directsound_no_resample Cn3, 0, WaveData_13E668
 
-global_label ToneData_080a0880
+global_label voicegroup121
     voice_directsound_no_resample Cn3, 0, WaveData_13FA10
 
-global_label ToneData_080a088c
+global_label voicegroup122
     voice_noise_alt Cn3, 0, 0, 0, 1, 0, 0
 
-global_label ToneData_080a0898
+global_label voicegroup123
     voice_noise_alt Cn3, 0, 0, 0, 1, 0, 0
 
-global_label ToneData_080a08a4
+global_label voicegroup124
     voice_directsound_no_resample Cn3, 0, WaveData_1108D8
 
-global_label ToneData_080a08b0
+global_label voicegroup125
     voice_directsound_no_resample Cn3, 0, WaveData_13D454
 
-global_label ToneData_080a08bc
+global_label voicegroup126
     voice_directsound_no_resample Cn3, 0, WaveData_15046C
 
-global_label ToneData_080a08c8
+global_label voicegroup127
     voice_noise_alt Cn3, 0, 0, 0, 1, 0, 0
 
-global_label ToneData_080a08d4
+global_label voicegroup128
     voice_noise_alt Cn3, 0, 1
 
-global_label ToneData_080a08e0
+global_label voicegroup129
     voice_square_1_alt Cn3, 0, 20, 2, 0, 1, 0, 0
     voice_noise_alt Cn3, 0, 0, 0, 1, 0, 0
 
-global_label ToneData_080a08f8
+global_label voicegroup130
     voice_noise_alt Cn3, 0, 1
 
-global_label ToneData_080a0904
+global_label voicegroup131
     voice_noise_alt Cn3, 0, 1
 
-global_label ToneData_080a0910
+global_label voicegroup132
     voice_square_1_alt Cn3, 0, 0, 2, 0, 3, 0, 0
     voice_square_2_alt Cn3, 0, 2, 0, 3, 0, 0
 
-global_label ToneData_080a0928
+global_label voicegroup133
     voice_square_1_alt Cn3, 0, 0, 2, 0, 2, 0, 0
 
-global_label ToneData_080a0934
+global_label voicegroup134
     voice_square_1_alt Cn3, 0, 0, 2
 
-global_label ToneData_080a0940
+global_label voicegroup135
     voice_noise_alt Cn3, 0, 1
 
-global_label ToneData_080a094c
+global_label voicegroup136
     voice_noise_alt Cn3, 0, 0
 
-global_label ToneData_080a0958
+global_label voicegroup137
     voice_directsound_no_resample Cn3, 0, WaveData_13AF9C
 
-global_label ToneData_080a0964
+global_label voicegroup138
     voice_square_1_alt Cn3, 0, 0, 0, 0, 1, 0, 0
 
-global_label ToneData_080a0970
+global_label voicegroup139
     voice_square_1_alt Cn3, 0, 0, 0, 0, 2, 0, 0
     voice_square_2_alt Cn3, 0, 0, 0, 2, 0, 0
 
-global_label ToneData_080a0988
+global_label voicegroup140
     voice_square_1_alt Cn3, 0, 21, 0
     voice_square_1_alt Cn3, 0, 20, 0
 
-global_label ToneData_080a09a0
+global_label voicegroup141
     voice_directsound_no_resample Cn3, 0, WaveData_EFDF8
 
-global_label ToneData_080a09ac
+global_label voicegroup142
     voice_square_1_alt Cn3, 0, 28, 2
     voice_noise_alt Cn3, 0, 0, 0, 1, 0, 0
 
-global_label ToneData_080a09c4
+global_label voicegroup143
     voice_directsound_no_resample Cn3, 0, WaveData_DADE4
 
-global_label ToneData_080a09d0
+global_label voicegroup144
     voice_noise_alt Cn3, 0, 0, 0, 1, 0, 0
 
-global_label ToneData_080a09dc
+global_label voicegroup145
     voice_directsound_no_resample Cn3, 0, WaveData_11CC70
 
-global_label ToneData_080a09e8
+global_label voicegroup146
     voice_directsound_no_resample Cn3, 0, WaveData_DD794
 
-global_label ToneData_080a09f4
+global_label voicegroup147
     voice_directsound_no_resample Cn3, 0, WaveData_DC588
 
-global_label ToneData_080a0a00
+global_label voicegroup148
     voice_noise_alt Cn3, 0, 0, 0, 4, 0, 0
 
-global_label ToneData_080a0a0c
+global_label voicegroup149
     voice_noise_alt Cn3, 0, 0, 0, 1, 0, 0
 
-global_label ToneData_080a0a18
+global_label voicegroup150
     voice_noise_alt Cn3, 0, 0, 0, 1, 0, 0
 
-global_label ToneData_080a0a24
+global_label voicegroup151
     voice_directsound_no_resample Cn3, 0, WaveData_ED92C
 
-global_label ToneData_080a0a30
+global_label voicegroup152
     voice_square_1_alt Cn3, 0, 0, 0, 0, 1, 0, 0
 
-global_label ToneData_080a0a3c
+global_label voicegroup153
     voice_noise_alt Cn3, 0, 0, 0, 1, 0, 0
 
-global_label ToneData_080a0a48
+global_label voicegroup154
     voice_noise_alt Cn3, 0, 0, 1, 4, 0, 0
 
-global_label ToneData_080a0a54
+global_label voicegroup155
     voice_noise_alt Cn3, 0, 0
 
-global_label ToneData_080a0a60
+global_label voicegroup156
     voice_noise_alt Cn3, 0, 0, 0, 1, 0, 0
 
-global_label ToneData_080a0a6c
+global_label voicegroup157
     voice_noise_alt Cn3, 0, 0, 1, 4, 0, 0
 
-global_label ToneData_080a0a78
+global_label voicegroup158
     voice_directsound Cn3, 0, WaveData_F93DC, 255, 255, 0, 0
 
-global_label ToneData_080a0a84
+global_label voicegroup159
     voice_square_1_alt Cn3, 0, 0, 2, 0, 7, 0, 0
     voice_square_2_alt Cn3, 0, 2, 0, 7, 0, 0
     voice_programmable_wave_alt Cn3, 0, wav_square_50, 0, 7, 0, 0
 
-global_label ToneData_080a0aa8
+global_label voicegroup160
     voice_directsound_no_resample Cn3, 0, WaveData_157240
 
-global_label ToneData_080a0ab4
+global_label voicegroup161
     voice_directsound_no_resample Cn3, 0, WaveData_118FC4
 
-global_label ToneData_080a0ac0
+global_label voicegroup162
     voice_directsound_no_resample Cn3, 0, WaveData_F808C
 
-global_label ToneData_080a0acc
+global_label voicegroup163
     voice_directsound_no_resample Cn3, 0, WaveData_125E48
 
-global_label ToneData_080a0ad8
+global_label voicegroup164
     voice_directsound_no_resample Cn3, 0, WaveData_1593E4
 
-global_label ToneData_080a0ae4
+global_label voicegroup165
     voice_directsound_no_resample Cn3, 0, WaveData_12CF80
 
-global_label ToneData_080a0af0
+global_label voicegroup166
     voice_directsound_no_resample Cn3, 0, WaveData_12FB60
 
-global_label ToneData_080a0afc
+global_label voicegroup167
     voice_directsound_no_resample Cn3, 0, WaveData_13364C
 
-global_label ToneData_080a0b08
+global_label voicegroup168
     voice_noise_alt Cn3, 0, 0, 1, 0, 15, 0
 
-global_label ToneData_080a0b14
+global_label voicegroup169
     voice_noise_alt Cn3, 0, 1, 0, 3, 0, 0
 
-global_label ToneData_080a0b20
+global_label voicegroup170
     voice_square_1_alt Cn3, 0, 0, 2
 
-global_label ToneData_080a0b2c
+global_label voicegroup171
     voice_square_1_alt Cn3, 0, 21, 2
 
-global_label ToneData_080a0b38
+global_label voicegroup172
     voice_square_1_alt Cn3, 0, 20, 2
 
-global_label ToneData_080a0b44
+global_label voicegroup173
     voice_square_1_alt Cn3, 0, 21, 2
 
-global_label ToneData_080a0b50
+global_label voicegroup174
     voice_directsound_no_resample Cn3, 0, WaveData_DE7A0
 
-global_label ToneData_080a0b5c
+global_label voicegroup175
     voice_square_1_alt Cn3, 0, 20, 2
     voice_noise_alt Cn3, 0, 0, 0, 1, 0, 0
 
-global_label ToneData_080a0b74
+global_label voicegroup176
     voice_noise_alt Cn3, 0, 0, 0, 1, 0, 0
 
-global_label ToneData_080a0b80
+global_label voicegroup177
     voice_square_1_alt Cn3, 0, 0, 0, 0, 1, 0, 0
 
-global_label ToneData_080a0b8c
+global_label voicegroup178
     voice_noise_alt Cn3, 0, 0, 0, 4, 0, 0
 
-global_label ToneData_080a0b98
+global_label voicegroup179
     voice_noise_alt Cn3, 0, 0, 1, 1, 0, 0
 
-global_label ToneData_080a0ba4
+global_label voicegroup180
     voice_noise_alt Cn3, 0, 0, 0, 1, 0, 0
 
-global_label ToneData_080a0bb0
+global_label voicegroup181
     voice_directsound_no_resample Cn3, 0, WaveData_14DAE0
 
-global_label ToneData_080a0bbc
+global_label voicegroup182
     voice_directsound_no_resample Cn3, 0, WaveData_12ADCC
 
-global_label ToneData_080a0bc8
+global_label voicegroup183
     voice_directsound_no_resample Cn3, 0, WaveData_F1394
 
-global_label ToneData_080a0bd4
+global_label voicegroup184
     voice_directsound_no_resample Cn3, 0, WaveData_F2BC8
 
-global_label ToneData_080a0be0
+global_label voicegroup185
     voice_directsound_no_resample Cn3, 0, WaveData_FB6FC
 
-global_label ToneData_080a0bec
+global_label voicegroup186
     voice_directsound_no_resample Cn3, 0, WaveData_13BCD0
 
-global_label ToneData_080a0bf8
+global_label voicegroup187
     voice_directsound_no_resample Cn3, 0, WaveData_154374
 
-global_label ToneData_080a0c04
+global_label voicegroup188
     voice_directsound_no_resample Cn3, 0, WaveData_154DFC
 
-global_label ToneData_080a0c10
+global_label voicegroup189
     voice_noise_alt Cn3, 0, 0, 0, 2, 0, 0
 
-global_label ToneData_080a0c1c
+global_label voicegroup190
     voice_directsound_no_resample Cn3, 0, WaveData_FD79C
 
-global_label ToneData_080a0c28
+global_label voicegroup191
     voice_directsound_no_resample Cn3, 0, WaveData_14348C
 
-global_label ToneData_080a0c34
+global_label voicegroup192
     voice_directsound_no_resample Cn3, 0, WaveData_152AC0
 
-global_label ToneData_080a0c40
+global_label voicegroup193
     voice_directsound_no_resample Cn3, 0, WaveData_10B13C
 
-global_label ToneData_080a0c4c
+global_label voicegroup194
     voice_directsound_no_resample Cn3, 0, WaveData_14AC10
 
-global_label ToneData_080a0c58
+global_label voicegroup195
     voice_directsound_no_resample Cn3, 0, WaveData_E46C0
 
-global_label ToneData_080a0c64
+global_label voicegroup196
     voice_directsound Cn3, 0, WaveData_E46C0
 
-global_label ToneData_080a0c70
+global_label voicegroup197
     voice_directsound_no_resample Cn3, 0, WaveData_D9F7C
 
-global_label ToneData_080a0c7c
+global_label voicegroup198
     voice_directsound_no_resample Cn3, 0, WaveData_13A2C4
 
-global_label ToneData_080a0c88
+global_label voicegroup199
     voice_directsound_no_resample Cn3, 0, WaveData_10DB98
 
-global_label ToneData_080a0c94
+global_label voicegroup200
     voice_directsound_no_resample Cn3, 0, WaveData_12646C
 
-global_label ToneData_080a0ca0
+global_label voicegroup201
     voice_directsound_no_resample Cn3, 0, WaveData_14BCDC
 
-global_label ToneData_080a0cac
+global_label voicegroup202
     voice_square_1_alt Cn3, 0, 0, 0, 0, 1, 0, 0
 
-global_label ToneData_080a0cb8
+global_label voicegroup203
     voice_square_1_alt Cn3, 0, 0, 2, 0, 1, 0, 0
 
-global_label ToneData_080a0cc4
+global_label voicegroup204
     voice_square_1_alt Cn3, 0, 0, 2, 0, 1, 0, 0
 
-global_label ToneData_080a0cd0
+global_label voicegroup205
     voice_noise_alt Cn3, 0, 0, 1, 0, 15, 0
     voice_noise_alt Cn3, 0, 0, 0, 1, 0, 0
 
-global_label ToneData_080a0ce8
+global_label voicegroup206
     voice_directsound_no_resample Cn3, 0, WaveData_12BCE8
 
-global_label ToneData_080a0cf4
+global_label voicegroup207
     voice_square_1_alt Cn3, 0, 0, 0
 
-global_label ToneData_080a0d00
+global_label voicegroup208
     voice_noise_alt Cn3, 0, 1, 0, 1, 0, 0
 
-global_label ToneData_080a0d0c
+global_label voicegroup209
     voice_directsound_no_resample Cn3, 0, WaveData_11AA34
 
-global_label ToneData_080a0d18
+global_label voicegroup210
     voice_directsound_no_resample Cn3, 0, WaveData_156A18
 
-global_label ToneData_080a0d24
+global_label voicegroup211
     voice_directsound_no_resample Cn3, 0, WaveData_F4344
 
-global_label ToneData_080a0d30
+global_label voicegroup212
     voice_directsound_no_resample Cn3, 0, WaveData_F5F00
 
-global_label ToneData_080a0d3c
+global_label voicegroup213
     voice_square_1_alt Cn3, 0, 19, 1
 
-global_label ToneData_080a0d48
+global_label voicegroup214
     voice_directsound_no_resample Cn3, 0, WaveData_108D38
 
-global_label ToneData_080a0d54
+global_label voicegroup215
     voice_square_1_alt Cn3, 0, 0, 1, 0, 1, 0, 0
 
-global_label ToneData_080a0d60
+global_label voicegroup216
     voice_noise_alt Cn3, 0, 1
 
-global_label ToneData_080a0d6c
+global_label voicegroup217
     voice_directsound_no_resample Cn3, 0, WaveData_FF61C
 
-global_label ToneData_080a0d78
+global_label voicegroup218
     voice_directsound_no_resample Cn3, 0, WaveData_1409FC
 
-global_label ToneData_080a0d84
+global_label voicegroup219
     voice_square_1_alt Cn3, 0, 0, 2
 
-global_label ToneData_080a0d90
+global_label voicegroup220
     voice_directsound_no_resample Cn3, 0, WaveData_1125BC
 
-global_label ToneData_080a0d9c
+global_label voicegroup221
     voice_directsound_no_resample Cn3, 0, WaveData_102A5C
 
-global_label ToneData_080a0da8
+global_label voicegroup222
     voice_directsound_no_resample Cn3, 0, WaveData_155978
 
-global_label ToneData_080a0db4
+global_label voicegroup223
     voice_directsound_no_resample Cn3, 0, WaveData_1163E8
 
-global_label ToneData_080a0dc0
+global_label voicegroup224
     voice_directsound_no_resample Cn3, 0, WaveData_11A114
 
-global_label ToneData_080a0dcc
+global_label voicegroup225
     voice_directsound_no_resample Cn3, 0, WaveData_1286B4
 
-global_label ToneData_080a0dd8
+global_label voicegroup226
     voice_square_1_alt Cn3, 0, 0, 2
 
-global_label ToneData_080a0de4
+global_label voicegroup227
     voice_directsound_no_resample Cn3, 0, WaveData_12E92C
 
-global_label ToneData_080a0df0
+global_label voicegroup228
     voice_directsound_no_resample Cn3, 0, WaveData_12D4BC
 
-global_label ToneData_080a0dfc
+global_label voicegroup229
     voice_directsound_no_resample Cn3, 0, WaveData_1061BC
 
-global_label ToneData_080a0e08
+global_label voicegroup230
     voice_directsound_no_resample Cn3, 0, WaveData_E5DEC
 
-global_label ToneData_080a0e14
+global_label voicegroup231
     voice_square_1_alt Cn3, 0, 0, 2, 0, 1, 0, 0
     voice_square_1_alt Cn3, 0, 0, 2, 0, 2, 0, 0
 
-global_label ToneData_080a0e2c
+global_label voicegroup232
     voice_directsound_no_resample Cn3, 0, WaveData_141544
 
-global_label ToneData_080a0e38
+global_label voicegroup233
     voice_directsound_no_resample Cn3, 0, WaveData_114CFC
 
-global_label ToneData_080a0e44
+global_label voicegroup234
     voice_noise_alt Cn3, 0, 0, 1, 0, 15, 0
     voice_noise_alt Cn3, 0, 0, 0, 1, 0, 0
 
-global_label ToneData_080a0e5c
+global_label voicegroup235
     voice_directsound_no_resample Cn3, 0, WaveData_137458
 
-global_label ToneData_080a0e68
+global_label voicegroup236
     voice_directsound_no_resample Cn3, 0, WaveData_158140
 
-global_label ToneData_080a0e74
+global_label voicegroup237
     voice_directsound_no_resample Cn3, 0, WaveData_E10EC
 
-    .byte 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00
-    .byte 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00
-    .byte 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01
-    .byte 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01
+keysplit t000, Cn1
+    split 0, Cn3
+    split 1, Cn7
 
-global_label keysplit_a0eb0
-    .byte 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01
-    .byte 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01
-    .byte 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00
-    .byte 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00
-    .byte 0x00, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01
-    .byte 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01
-    .byte 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01
-    .byte 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01
-    .byte 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01, 0x01
+keysplit t001, Cn0
+    split 0, Cs2
+    split 1, Cn7
 
 wav_sine:
     .incbin "sound/programmable_wave_samples/sine.pcm"

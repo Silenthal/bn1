@@ -21,5 +21,5 @@ global_label se_misc_driving
     .byte 0
     .byte 0
     .byte 163
-    .word ToneData_080a0748
+    .word voicegroup032
     .word Track_080BAC3C
