@@ -1,10 +1,19 @@
+    .equ mus_home_town_grp, voicegroup011
+    .equ mus_home_town_pri, 0
+    .equ mus_home_town_rev, reverb_set+35
+    .equ mus_home_town_mvl, 127
+    .equ mus_home_town_key, 0
+    .equ mus_home_town_tbs, 1
+    .equ mus_home_town_exg, 0
+    .equ mus_home_town_cmp, 1
+
 Track_080A3960:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_home_town_key+0
 LABEL_080A3962:
-    .byte TEMPO, 60
+    .byte TEMPO, 120*mus_home_town_tbs/2
     .byte VOICE, 0
-    .byte VOL  , 120
-    .byte PAN  , 64
+    .byte VOL  , 120*mus_home_town_mvl/mxv
+    .byte PAN  , c_v+0
     .byte XCMD , xIECV, 20, xIECL, 2
     .byte    N06, Bn0, v112
     .byte    N36, Cs2, v060
@@ -419,11 +428,11 @@ LABEL_080A3A9D:
     .byte FINE
 
 Track_080A3D26:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_home_town_key+0
 LABEL_080A3D28:
     .byte VOICE, 15
-    .byte VOL  , 94
-    .byte PAN  , 64
+    .byte VOL  , 94*mus_home_town_mvl/mxv
+    .byte PAN  , c_v+0
     .byte BENDR, 12
     .byte XCMD , xIECV, 40, xIECL, 3
     .byte    N06, En2, v127
@@ -755,10 +764,10 @@ LABEL_080A3E97:
     .byte W66
     .byte    N06, Bn2, v040
     .byte W06
-    .byte BEND , 64
+    .byte BEND , c_v+0
     .byte    N24, Bn3, v100
     .byte W10
-    .byte BEND , 63
+    .byte BEND , c_v-1
     .byte W02
     .byte    Dn3
     .byte W02
@@ -828,13 +837,13 @@ LABEL_080A3E97:
     .byte FINE
 
 Track_080A3FD9:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_home_town_key+0
 LABEL_080A3FDB:
     .byte VOICE, 6
     .byte W01
-    .byte VOL  , 103
+    .byte VOL  , 103*mus_home_town_mvl/mxv
     .byte W01
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte W01
     .byte LFOS , 28
     .byte W01
@@ -1308,7 +1317,7 @@ LABEL_080A41DD:
     .byte TIE, En4, v100
     .byte W96
     .byte W06
-    .byte VOL  , 98
+    .byte VOL  , 98*mus_home_town_mvl/mxv
     .byte W06
     .byte    Gs5
     .byte W06
@@ -1337,18 +1346,18 @@ LABEL_080A41DD:
     .byte    FsM1
     .byte W06
     .byte EOT
-    .byte VOL  , 13
+    .byte VOL  , 13*mus_home_town_mvl/mxv
     .byte W06
     .byte GOTO
     .word LABEL_080A3FDB
     .byte FINE
 
 Track_080A4305:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_home_town_key+0
 LABEL_080A4307:
     .byte VOICE, 1
-    .byte VOL  , 75
-    .byte PAN  , 64
+    .byte VOL  , 75*mus_home_town_mvl/mxv
+    .byte PAN  , c_v+0
     .byte LFOS , 28
     .byte LFODL, 14
     .byte BENDR, 12
@@ -1448,24 +1457,24 @@ LABEL_080A434D:
     .byte W54
     .byte    N06, Gs3, v052
     .byte W18
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N06, An2, v127
     .byte W06
     .byte    An2, v040
     .byte W06
     .byte    N12, An2, v100
     .byte W12
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, Bn2, v127
     .byte W06
     .byte    Bn2, v040
     .byte W06
     .byte    N12, Bn2, v100
     .byte W12
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N12, Cs3, v124
     .byte W12
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, An2, v100
     .byte W06
     .byte    An2, v060
@@ -1474,27 +1483,27 @@ LABEL_080A434D:
     .byte W06
     .byte    N01, An2, v012
     .byte W06
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N12, Cs3, v127
     .byte W12
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N06, Ds3
     .byte W06
     .byte    Ds3, v040
     .byte W06
     .byte    N12, Ds3, v100
     .byte W12
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, En3, v127
     .byte W06
     .byte    En3, v040
     .byte W06
     .byte    N12, En3, v100
     .byte W12
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N12, Fs3, v124
     .byte W12
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, Ds3, v100
     .byte W06
     .byte    Ds3, v060
@@ -1503,7 +1512,7 @@ LABEL_080A434D:
     .byte W06
     .byte    N01, Ds3, v012
     .byte W06
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N12, Cs3, v127
     .byte W12
     .byte W18
@@ -1644,7 +1653,7 @@ LABEL_080A434D:
     .byte    An3, v052
     .byte W06
     .byte W12
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N06, Fs3, v100
     .byte W06
     .byte    Fs3, v060
@@ -1657,12 +1666,12 @@ LABEL_080A434D:
     .byte W06
     .byte    Fs3, v060
     .byte W18
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, Bn3, v100
     .byte W06
     .byte    Bn3, v060
     .byte W06
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N06, Ds4, v100
     .byte W06
     .byte    Ds4, v060
@@ -1684,7 +1693,7 @@ LABEL_080A434D:
     .byte W06
     .byte    Gs3, v060
     .byte W18
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, En4, v100
     .byte W06
     .byte    En4, v060
@@ -1697,7 +1706,7 @@ LABEL_080A434D:
     .byte W06
     .byte    Bn3, v060
     .byte W06
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N12, En4, v092
     .byte W12
     .byte    N06, Ds4
@@ -1777,7 +1786,7 @@ LABEL_080A434D:
     .byte TIE, Gs3, v092
     .byte W96
     .byte W06
-    .byte VOL  , 70
+    .byte VOL  , 70*mus_home_town_mvl/mxv
     .byte W06
     .byte    Fs3
     .byte W06
@@ -1806,20 +1815,20 @@ LABEL_080A434D:
     .byte    AnM2
     .byte W06
     .byte EOT
-    .byte VOL  , 4
+    .byte VOL  , 4*mus_home_town_mvl/mxv
     .byte W06
     .byte GOTO
     .word LABEL_080A4307
     .byte FINE
 
 Track_080A4600:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_home_town_key+0
 LABEL_080A4602:
     .byte VOICE, 18
     .byte W03
     .byte VOL  , 75
     .byte W03
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte W03
     .byte BENDR, 12
     .byte W03
@@ -1897,7 +1906,7 @@ LABEL_080A464A:
     .byte W01
     .byte VOICE, 20
     .byte W12
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte W12
     .byte    N04, Cs3, v040
     .byte W04
@@ -1995,11 +2004,11 @@ LABEL_080A464A:
     .align 2, 0
 
 global_label mus_home_town
-    .byte 5
-    .byte 0
-    .byte 0
-    .byte 163
-    .word voicegroup011
+    .byte 5 @ NumTrks
+    .byte 0 @ NumBlks
+    .byte mus_home_town_pri @ Priority
+    .byte mus_home_town_rev @Reverb
+    .word mus_home_town_grp
     .word Track_080A3960
     .word Track_080A3D26
     .word Track_080A3FD9

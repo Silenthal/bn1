@@ -1,9 +1,18 @@
+    .equ SongHeader_080BAAD0_grp, voicegroup207
+    .equ SongHeader_080BAAD0_pri, 64
+    .equ SongHeader_080BAAD0_rev, reverb_set-128
+    .equ SongHeader_080BAAD0_mvl, 127
+    .equ SongHeader_080BAAD0_key, 0
+    .equ SongHeader_080BAAD0_tbs, 1
+    .equ SongHeader_080BAAD0_exg, 0
+    .equ SongHeader_080BAAD0_cmp, 1
+
 Track_080BAAB4:
-    .byte KEYSH, 0
-    .byte TEMPO, 60
+    .byte KEYSH, SongHeader_080BAAD0_key+0
+    .byte TEMPO, 120*SongHeader_080BAAD0_tbs/2
     .byte VOICE, 0
-    .byte VOL  , 127
-    .byte PAN  , 64
+    .byte VOL  , 127*SongHeader_080BAAD0_mvl/mxv
+    .byte PAN  , c_v+0
     .byte    N02, An2, v032
     .byte W03
     .byte    An2, v064
@@ -19,9 +28,9 @@ Track_080BAAB4:
     .align 2, 0
 
 global_label SongHeader_080BAAD0
-    .byte 1
-    .byte 0
-    .byte 64
-    .byte 0
-    .word voicegroup207
+    .byte 1 @ NumTrks
+    .byte 0 @ NumBlks
+    .byte SongHeader_080BAAD0_pri @ Priority
+    .byte SongHeader_080BAAD0_rev @Reverb
+    .word SongHeader_080BAAD0_grp
     .word Track_080BAAB4

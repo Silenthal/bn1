@@ -1,9 +1,18 @@
+    .equ mus_vs_life_virus_grp, voicegroup026
+    .equ mus_vs_life_virus_pri, 0
+    .equ mus_vs_life_virus_rev, reverb_set+35
+    .equ mus_vs_life_virus_mvl, 127
+    .equ mus_vs_life_virus_key, 0
+    .equ mus_vs_life_virus_tbs, 1
+    .equ mus_vs_life_virus_exg, 0
+    .equ mus_vs_life_virus_cmp, 1
+
 Track_080AD88C:
-    .byte KEYSH, 0
-    .byte TEMPO, 77
+    .byte KEYSH, mus_vs_life_virus_key+0
+    .byte TEMPO, 154*mus_vs_life_virus_tbs/2
     .byte VOICE, 0
-    .byte VOL  , 120
-    .byte PAN  , 64
+    .byte VOL  , 120*mus_vs_life_virus_mvl/mxv
+    .byte PAN  , c_v+0
     .byte XCMD , xIECV, 20, xIECL, 2
     .byte    N06, Bn0, v112
     .byte    N24, Cs2, v060
@@ -520,11 +529,11 @@ LABEL_080ADB6B:
     .byte FINE
 
 Track_080ADCB5:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_vs_life_virus_key+0
     .byte W24
     .byte VOICE, 1
     .byte W06
-    .byte VOL  , 94
+    .byte VOL  , 94*mus_vs_life_virus_mvl/mxv
     .byte W06
     .byte W06
     .byte XCMD , xIECV, 40
@@ -542,12 +551,12 @@ Track_080ADCB5:
     .byte W06
     .byte MODT , 0
     .byte W06
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte W06
     .byte    N96, Fs3, v072
     .byte W96
 LABEL_080ADCDD:
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, Gn1, v100
     .byte W03
     .byte    Gn1, v060
@@ -564,7 +573,7 @@ LABEL_080ADCDD:
     .byte W03
     .byte    Gn2, v060
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, Gn2, v100
     .byte W03
     .byte    Gn2, v060
@@ -581,7 +590,7 @@ LABEL_080ADCDD:
     .byte W03
     .byte    Fs3, v060
     .byte W03
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, Gn3, v100
     .byte W03
     .byte    Gn3, v060
@@ -598,7 +607,7 @@ LABEL_080ADCDD:
     .byte W03
     .byte    Fn4, v060
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, Gn4, v100
     .byte W03
     .byte    Gn4, v060
@@ -617,7 +626,7 @@ LABEL_080ADCDD:
     .byte W03
     .byte PEND
 LABEL_080ADD4A:
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N06, Gn3, v080
     .byte W06
     .byte    Gn3, v032
@@ -652,7 +661,7 @@ LABEL_080ADD4A:
     .byte W06
     .byte PEND
 LABEL_080ADD7E:
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, Gn5, v100
     .byte W03
     .byte    Gn5, v060
@@ -669,7 +678,7 @@ LABEL_080ADD7E:
     .byte W03
     .byte    Gn4, v060
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, Fs4, v100
     .byte W03
     .byte    Fs4, v060
@@ -686,7 +695,7 @@ LABEL_080ADD7E:
     .byte W03
     .byte    Gn3, v060
     .byte W03
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, Fn3, v100
     .byte W03
     .byte    Fn3, v060
@@ -703,7 +712,7 @@ LABEL_080ADD7E:
     .byte W03
     .byte    Gn2, v060
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, Gn2, v100
     .byte W03
     .byte    Gn2, v060
@@ -722,7 +731,7 @@ LABEL_080ADD7E:
     .byte W03
     .byte PEND
 LABEL_080ADDEB:
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N06, Gn3, v080
     .byte W06
     .byte    Gn3, v032
@@ -772,7 +781,7 @@ LABEL_080ADDEB:
     .byte W03
     .byte    Gn2, v060
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, Gn2, v100
     .byte W03
     .byte    Gn2, v060
@@ -789,7 +798,7 @@ LABEL_080ADDEB:
     .byte W03
     .byte    Fs3, v060
     .byte W03
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, Gn3, v100
     .byte W03
     .byte    Gn3, v060
@@ -806,7 +815,7 @@ LABEL_080ADDEB:
     .byte W03
     .byte    Fn4, v060
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, Gn4, v100
     .byte W03
     .byte    Gn4, v060
@@ -823,7 +832,7 @@ LABEL_080ADDEB:
     .byte W03
     .byte    Gn5, v060
     .byte W03
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N06, Gn3, v080
     .byte W06
     .byte    Gn3, v032
@@ -869,7 +878,7 @@ LABEL_080ADDEB:
     .byte PATT
     .word LABEL_080ADDEB
 LABEL_080ADEDA:
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, En1, v100
     .byte W03
     .byte    En1, v060
@@ -886,7 +895,7 @@ LABEL_080ADEDA:
     .byte W03
     .byte    En2, v060
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, En2, v100
     .byte W03
     .byte    En2, v060
@@ -903,7 +912,7 @@ LABEL_080ADEDA:
     .byte W03
     .byte    Ds3, v060
     .byte W03
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, En3, v100
     .byte W03
     .byte    En3, v060
@@ -920,7 +929,7 @@ LABEL_080ADEDA:
     .byte W03
     .byte    Dn4, v060
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, En4, v100
     .byte W03
     .byte    En4, v060
@@ -938,7 +947,7 @@ LABEL_080ADEDA:
     .byte    En5, v060
     .byte W03
     .byte PEND
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N06, En3, v080
     .byte W06
     .byte    En3, v032
@@ -972,7 +981,7 @@ LABEL_080ADEDA:
     .byte    Fs3, v012
     .byte W06
 LABEL_080ADF7A:
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, En5, v100
     .byte W03
     .byte    En5, v060
@@ -989,7 +998,7 @@ LABEL_080ADF7A:
     .byte W03
     .byte    En4, v060
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, Ds4, v112
     .byte W03
     .byte    Ds4, v060
@@ -1006,7 +1015,7 @@ LABEL_080ADF7A:
     .byte W03
     .byte    En3, v060
     .byte W03
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, Dn3, v120
     .byte W03
     .byte    Dn3, v080
@@ -1023,7 +1032,7 @@ LABEL_080ADF7A:
     .byte W03
     .byte    En2, v080
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, En2, v120
     .byte W03
     .byte    En2, v080
@@ -1041,7 +1050,7 @@ LABEL_080ADF7A:
     .byte    En1, v080
     .byte W03
     .byte PEND
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N06, En4
     .byte W06
     .byte    En4, v032
@@ -1077,7 +1086,7 @@ LABEL_080ADF7A:
     .byte PATT
     .word LABEL_080ADEDA
 LABEL_080AE01E:
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N06, En4, v092
     .byte W06
     .byte    En4, v060
@@ -1114,7 +1123,7 @@ LABEL_080AE01E:
     .byte PATT
     .word LABEL_080ADF7A
     .byte W48
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, Dn3, v060
     .byte W03
     .byte    Dn3, v032
@@ -1131,7 +1140,7 @@ LABEL_080AE01E:
     .byte W03
     .byte    En2, v052
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, En2, v100
     .byte W03
     .byte    En2, v060
@@ -1155,7 +1164,7 @@ LABEL_080AE01E:
     .byte PATT
     .word LABEL_080ADF7A
     .byte W72
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, En2, v100
     .byte W03
     .byte    En2, v060
@@ -1172,7 +1181,7 @@ LABEL_080AE01E:
     .byte W03
     .byte    En1, v080
     .byte W03
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, En1, v100
     .byte W03
     .byte    En1, v060
@@ -1189,7 +1198,7 @@ LABEL_080AE01E:
     .byte W03
     .byte    En2, v060
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, An3, v100
     .byte W03
     .byte    An3, v060
@@ -1206,7 +1215,7 @@ LABEL_080AE01E:
     .byte W03
     .byte    En4, v060
     .byte W03
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, Gn3, v100
     .byte W03
     .byte    Gn3, v060
@@ -1223,7 +1232,7 @@ LABEL_080AE01E:
     .byte W03
     .byte    Fn4, v060
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, Gn4, v100
     .byte W03
     .byte    Gn4, v060
@@ -1240,7 +1249,7 @@ LABEL_080AE01E:
     .byte W03
     .byte    Gn5, v060
     .byte W03
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, Gs5, v100
     .byte W03
     .byte    Gs5, v060
@@ -1257,7 +1266,7 @@ LABEL_080AE01E:
     .byte W03
     .byte    Gs4, v060
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, Gn4, v100
     .byte W03
     .byte    Gn4, v060
@@ -1274,7 +1283,7 @@ LABEL_080AE01E:
     .byte W03
     .byte    Gs3, v060
     .byte W03
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, Cn3, v100
     .byte W03
     .byte    Cn3, v060
@@ -1291,7 +1300,7 @@ LABEL_080AE01E:
     .byte W03
     .byte    Dn2, v060
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, Dn2, v100
     .byte W03
     .byte    Dn2, v060
@@ -1324,7 +1333,7 @@ LABEL_080AE01E:
     .byte W03
     .byte    Bn2, v060
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, Bn2, v100
     .byte W03
     .byte    Bn2, v060
@@ -1341,7 +1350,7 @@ LABEL_080AE01E:
     .byte W03
     .byte    As3, v060
     .byte W03
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, Bn3, v100
     .byte W03
     .byte    Bn3, v060
@@ -1358,7 +1367,7 @@ LABEL_080AE01E:
     .byte W03
     .byte    An4, v060
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, Bn4, v100
     .byte W03
     .byte    Bn4, v060
@@ -1376,7 +1385,7 @@ LABEL_080AE01E:
     .byte    Bn5, v060
     .byte W03
     .byte W48
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, Cs1, v100
     .byte W03
     .byte    N03
@@ -1393,7 +1402,7 @@ LABEL_080AE01E:
     .byte W03
     .byte    Fs2
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, Bn3
     .byte W03
     .byte    Cs3
@@ -1415,10 +1424,10 @@ LABEL_080AE01E:
     .byte FINE
 
 Track_080AE228:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_vs_life_virus_key+0
     .byte VOICE, 23
-    .byte VOL  , 113
-    .byte PAN  , 64
+    .byte VOL  , 113*mus_vs_life_virus_mvl/mxv
+    .byte PAN  , c_v+0
     .byte BENDR, 12
     .byte    N15, Gn3, v112
     .byte W15
@@ -1579,10 +1588,10 @@ LABEL_080AE28A:
     .byte    N10, Gn0
     .byte W12
 LABEL_080AE32B:
-    .byte BEND , 64
+    .byte BEND , c_v+0
     .byte    N24, En0, v127
     .byte W06
-    .byte BEND , 63
+    .byte BEND , c_v-1
     .byte W04
     .byte    Dn3
     .byte W02
@@ -1623,10 +1632,10 @@ LABEL_080AE34B:
     .byte PEND
     .byte VOICE, 21
     .byte MODT , 2
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N92, Fs4, v120
     .byte W08
-    .byte PAN  , 110
+    .byte PAN  , c_v+46
     .byte W08
     .byte    En6
     .byte W08
@@ -1651,7 +1660,7 @@ LABEL_080AE34B:
     .byte    N03, Fs4, v052
     .byte W03
     .byte VOICE, 26
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N10, En0, v127
     .byte W12
     .byte    N10
@@ -1672,10 +1681,10 @@ LABEL_080AE34B:
     .word LABEL_080AE34B
     .byte VOICE, 21
     .byte MODT , 2
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N92, Ds4, v120
     .byte W08
-    .byte PAN  , 10
+    .byte PAN  , c_v-54
     .byte W08
     .byte    GsM1
     .byte W08
@@ -1700,7 +1709,7 @@ LABEL_080AE34B:
     .byte    N03, Ds4, v052
     .byte W03
     .byte VOICE, 26
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N16, En0, v120
     .byte W18
     .byte    En1, v100
@@ -1737,10 +1746,10 @@ LABEL_080AE34B:
     .byte W18
     .byte    N10, An0, v120
     .byte W12
-    .byte BEND , 64
+    .byte BEND , c_v+0
     .byte    N24, Bn0
     .byte W06
-    .byte BEND , 63
+    .byte BEND , c_v-1
     .byte W04
     .byte    Dn3
     .byte W02
@@ -1780,13 +1789,13 @@ LABEL_080AE34B:
     .byte FINE
 
 Track_080AE44E:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_vs_life_virus_key+0
     .byte W24
     .byte VOICE, 15
     .byte W06
-    .byte VOL  , 103
+    .byte VOL  , 103*mus_vs_life_virus_mvl/mxv
     .byte W06
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte W06
     .byte W06
     .byte XCMD , xIECV, 40
@@ -1804,10 +1813,10 @@ Track_080AE44E:
     .byte W06
     .byte MODT , 0
     .byte W06
-    .byte BEND , 64
+    .byte BEND , c_v+0
     .byte    N72, Gs3, v100
     .byte W54
-    .byte BEND , 63
+    .byte BEND , c_v-1
     .byte W03
     .byte    Dn3
     .byte W02
@@ -2185,13 +2194,13 @@ LABEL_080AE5FC:
     .byte FINE
 
 Track_080AE6CE:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_vs_life_virus_key+0
     .byte W24
     .byte VOICE, 5
     .byte W06
-    .byte VOL  , 120
+    .byte VOL  , 120*mus_vs_life_virus_mvl/mxv
     .byte W06
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte W06
     .byte W06
     .byte XCMD , xIECV, 40
@@ -2216,7 +2225,7 @@ Track_080AE6CE:
 LABEL_080AE6FA:
     .byte W96
     .byte VOICE, 5
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N06, Cn4, v100
     .byte W06
     .byte    Cn4, v032
@@ -2378,7 +2387,7 @@ LABEL_080AE772:
     .byte W06
     .byte    Bn3, v012
     .byte W18
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, En2, v100
     .byte W03
     .byte    En2, v060
@@ -2395,7 +2404,7 @@ LABEL_080AE772:
     .byte W03
     .byte    Dn3, v060
     .byte W03
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, En3, v112
     .byte W03
     .byte    En3, v080
@@ -2412,7 +2421,7 @@ LABEL_080AE772:
     .byte W03
     .byte    Dn4, v080
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, En4, v120
     .byte W03
     .byte    En4, v080
@@ -2429,7 +2438,7 @@ LABEL_080AE772:
     .byte W03
     .byte    Dn5, v080
     .byte W03
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N06, An4, v100
     .byte W06
     .byte    An4, v032
@@ -2564,7 +2573,7 @@ LABEL_080AE8E4:
     .byte W06
     .byte PEND
     .byte W48
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, En3, v060
     .byte W03
     .byte    En3, v032
@@ -2581,7 +2590,7 @@ LABEL_080AE8E4:
     .byte W03
     .byte    Dn4, v052
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, En4, v100
     .byte W03
     .byte    En4, v060
@@ -2598,7 +2607,7 @@ LABEL_080AE8E4:
     .byte W03
     .byte    Dn5, v080
     .byte W03
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N06, Gn4, v040
     .byte W06
     .byte    Gn4, v020
@@ -2636,7 +2645,7 @@ LABEL_080AE8E4:
     .byte PATT
     .word LABEL_080AE8E4
     .byte W72
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, En4, v100
     .byte W03
     .byte    En4, v060
@@ -2653,7 +2662,7 @@ LABEL_080AE8E4:
     .byte W03
     .byte    Dn5, v080
     .byte W03
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, En5, v100
     .byte W03
     .byte    En5, v060
@@ -2670,7 +2679,7 @@ LABEL_080AE8E4:
     .byte W03
     .byte    Gn4, v060
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, En4, v100
     .byte W03
     .byte    En4, v060
@@ -2687,7 +2696,7 @@ LABEL_080AE8E4:
     .byte W03
     .byte    Gn3, v060
     .byte W03
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, Fn3, v112
     .byte W03
     .byte    Fn3, v080
@@ -2704,7 +2713,7 @@ LABEL_080AE8E4:
     .byte W03
     .byte    Gn2, v080
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, Fn2, v120
     .byte W03
     .byte    Fn2, v080
@@ -2721,7 +2730,7 @@ LABEL_080AE8E4:
     .byte W03
     .byte    Gn1, v080
     .byte W03
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, Gs1, v100
     .byte W03
     .byte    Gs1, v060
@@ -2738,7 +2747,7 @@ LABEL_080AE8E4:
     .byte W03
     .byte    Gn2, v060
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, Gs2, v100
     .byte W03
     .byte    Gs2, v060
@@ -2755,7 +2764,7 @@ LABEL_080AE8E4:
     .byte W03
     .byte    Gn3, v060
     .byte W03
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, Dn4, v100
     .byte W03
     .byte    Dn4, v060
@@ -2772,7 +2781,7 @@ LABEL_080AE8E4:
     .byte W03
     .byte    Cn5, v060
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, Dn5, v100
     .byte W03
     .byte    Dn5, v060
@@ -2789,7 +2798,7 @@ LABEL_080AE8E4:
     .byte W03
     .byte    Cn6, v060
     .byte W03
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, Bn5, v100
     .byte W03
     .byte    Bn5, v060
@@ -2806,7 +2815,7 @@ LABEL_080AE8E4:
     .byte W03
     .byte    Bn4, v060
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, As4, v100
     .byte W03
     .byte    As4, v060
@@ -2823,7 +2832,7 @@ LABEL_080AE8E4:
     .byte W03
     .byte    Bn3, v060
     .byte W03
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, An3, v100
     .byte W03
     .byte    An3, v060
@@ -2840,7 +2849,7 @@ LABEL_080AE8E4:
     .byte W03
     .byte    Bn2, v060
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, Bn2, v100
     .byte W03
     .byte    Bn2, v060
@@ -2858,7 +2867,7 @@ LABEL_080AE8E4:
     .byte    Bn1, v060
     .byte W03
     .byte W48
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, Bn5, v100
     .byte W03
     .byte    Fs5
@@ -2875,7 +2884,7 @@ LABEL_080AE8E4:
     .byte W03
     .byte    Cs4
     .byte W03
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, Bn3
     .byte W03
     .byte    Fs3
@@ -2899,11 +2908,11 @@ LABEL_080AE8E4:
     .align 2, 0
 
 global_label mus_vs_life_virus
-    .byte 5
-    .byte 0
-    .byte 0
-    .byte 163
-    .word voicegroup026
+    .byte 5 @ NumTrks
+    .byte 0 @ NumBlks
+    .byte mus_vs_life_virus_pri @ Priority
+    .byte mus_vs_life_virus_rev @Reverb
+    .word mus_vs_life_virus_grp
     .word Track_080AD88C
     .word Track_080ADCB5
     .word Track_080AE228

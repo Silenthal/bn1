@@ -1,9 +1,18 @@
+    .equ mus_winner_grp, voicegroup027
+    .equ mus_winner_pri, 0
+    .equ mus_winner_rev, reverb_set+35
+    .equ mus_winner_mvl, 127
+    .equ mus_winner_key, 0
+    .equ mus_winner_tbs, 1
+    .equ mus_winner_exg, 0
+    .equ mus_winner_cmp, 1
+
 Track_080AEB38:
-    .byte KEYSH, 0
-    .byte TEMPO, 68
+    .byte KEYSH, mus_winner_key+0
+    .byte TEMPO, 136*mus_winner_tbs/2
     .byte VOICE, 0
-    .byte VOL  , 120
-    .byte PAN  , 64
+    .byte VOL  , 120*mus_winner_mvl/mxv
+    .byte PAN  , c_v+0
     .byte XCMD , xIECV, 20, xIECL, 2
     .byte    N06, Bn0, v112
     .byte    N02, Fs1, v064
@@ -131,10 +140,10 @@ LABEL_080AEB88:
     .byte FINE
 
 Track_080AEC4A:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_winner_key+0
     .byte VOICE, 15
-    .byte VOL  , 94
-    .byte PAN  , 64
+    .byte VOL  , 94*mus_winner_mvl/mxv
+    .byte PAN  , c_v+0
     .byte XCMD , xIECV, 40, xIECL, 3
     .byte BENDR, 12
     .byte LFOS , 28
@@ -248,10 +257,10 @@ LABEL_080AEC7F:
     .byte FINE
 
 Track_080AED03:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_winner_key+0
     .byte VOICE, 21
-    .byte VOL  , 56
-    .byte PAN  , 0
+    .byte VOL  , 56*mus_winner_mvl/mxv
+    .byte PAN  , c_v-64
     .byte BENDR, 12
     .byte    N04, Dn3, v100
     .byte    N04, Fs3
@@ -265,7 +274,7 @@ Track_080AED03:
     .byte    Dn3, v032
     .byte    N04, Fs3
     .byte W06
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N04, Cs3, v100
     .byte    N04, En3
     .byte W06
@@ -278,7 +287,7 @@ Track_080AED03:
     .byte    Cs3, v032
     .byte    N04, En3
     .byte W12
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N04, Cs3, v112
     .byte    N04, En3
     .byte W06
@@ -338,10 +347,10 @@ LABEL_080AED54:
     .byte FINE
 
 Track_080AEDA1:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_winner_key+0
     .byte VOICE, 1
-    .byte VOL  , 99
-    .byte PAN  , 64
+    .byte VOL  , 99*mus_winner_mvl/mxv
+    .byte PAN  , c_v+0
     .byte XCMD , xIECV, 40, xIECL, 3
     .byte BENDR, 12
     .byte LFOS , 31
@@ -393,8 +402,8 @@ Track_080AEDA1:
     .byte    N30, Ds4, v100
     .byte W30
 LABEL_080AEDFD:
-    .byte VOL  , 85
-    .byte PAN  , 0
+    .byte VOL  , 85*mus_winner_mvl/mxv
+    .byte PAN  , c_v-64
     .byte    N06, Gn4, v100
     .byte W06
     .byte    Gn4, v040
@@ -411,7 +420,7 @@ LABEL_080AEDFD:
     .byte W06
     .byte    Gn4, v040
     .byte W06
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, Fs4, v100
     .byte W06
     .byte    Fs4, v040
@@ -428,7 +437,7 @@ LABEL_080AEDFD:
     .byte W06
     .byte    Fs4, v040
     .byte W06
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N06, An4, v100
     .byte W06
     .byte    An4, v040
@@ -445,7 +454,7 @@ LABEL_080AEDFD:
     .byte W06
     .byte    An4, v040
     .byte W06
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, Bn4, v100
     .byte W06
     .byte    Bn4, v040
@@ -462,7 +471,7 @@ LABEL_080AEDFD:
     .byte W06
     .byte    Bn4, v040
     .byte W06
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N06, Gn4, v100
     .byte W06
     .byte    Gn4, v040
@@ -479,7 +488,7 @@ LABEL_080AEDFD:
     .byte W06
     .byte    Gn4, v040
     .byte W06
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, Fs4, v100
     .byte W06
     .byte    Fs4, v040
@@ -496,7 +505,7 @@ LABEL_080AEDFD:
     .byte W06
     .byte    Fs4, v040
     .byte W06
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N06, Fs4, v100
     .byte W06
     .byte    Fs4, v040
@@ -522,10 +531,10 @@ LABEL_080AEDFD:
     .byte FINE
 
 Track_080AEEC8:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_winner_key+0
     .byte VOICE, 5
-    .byte VOL  , 99
-    .byte PAN  , 64
+    .byte VOL  , 99*mus_winner_mvl/mxv
+    .byte PAN  , c_v+0
     .byte XCMD , xIECV, 40, xIECL, 3
     .byte BENDR, 12
     .byte LFOS , 31
@@ -579,7 +588,7 @@ Track_080AEEC8:
     .byte    N06, Bn4, v052
     .byte W06
 LABEL_080AEF28:
-    .byte VOL  , 89
+    .byte VOL  , 89*mus_winner_mvl/mxv
     .byte    N06, Bn4, v100
     .byte W06
     .byte    Bn4, v040
@@ -703,11 +712,11 @@ LABEL_080AEF28:
     .align 2, 0
 
 global_label mus_winner
-    .byte 5
-    .byte 0
-    .byte 0
-    .byte 163
-    .word voicegroup027
+    .byte 5 @ NumTrks
+    .byte 0 @ NumBlks
+    .byte mus_winner_pri @ Priority
+    .byte mus_winner_rev @Reverb
+    .word mus_winner_grp
     .word Track_080AEB38
     .word Track_080AEC4A
     .word Track_080AED03

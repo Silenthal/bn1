@@ -1,9 +1,18 @@
-Track_080A2F38:
-    .byte KEYSH, 0
-    .byte TEMPO, 71
-    .byte PAN  , 64
+    .equ mus_title_grp, voicegroup010
+    .equ mus_title_pri, 0
+    .equ mus_title_rev, reverb_set+35
+    .equ mus_title_mvl, 127
+    .equ mus_title_key, 0
+    .equ mus_title_tbs, 1
+    .equ mus_title_exg, 0
+    .equ mus_title_cmp, 1
+
+mus_title_1:
+    .byte KEYSH, mus_title_key+0
+    .byte TEMPO, 142*mus_title_tbs/2
+    .byte PAN  , c_v+0
     .byte XCMD , xIECV, 20, xIECL, 2
-    .byte VOL  , 113
+    .byte VOL  , 113*mus_title_mvl/mxv*mus_title_mvl/mxv
     .byte W96
     .byte VOICE, 0
     .byte    N06, Bn0, v112
@@ -170,39 +179,39 @@ Track_080A2F38:
     .byte W96
     .byte W96
     .byte W48
-    .byte VOL  , 28
+    .byte VOL  , 28*mus_title_mvl/mxv
     .byte    N06, Bn0, v112
     .byte    N02, Fs1, v072
     .byte W06
-    .byte VOL  , 31
+    .byte VOL  , 31*mus_title_mvl/mxv
     .byte W06
     .byte    As0
     .byte    N06, Bn0, v112
     .byte    N02, Fs1, v072
     .byte W06
-    .byte VOL  , 38
+    .byte VOL  , 38*mus_title_mvl/mxv
     .byte W06
     .byte    Fs1
     .byte    N10, Ds1, v127
     .byte    N02, Fs1, v072
     .byte W06
-    .byte VOL  , 45
+    .byte VOL  , 45*mus_title_mvl/mxv
     .byte W06
     .byte    Cs2
     .byte    N02, Fs1, v052
     .byte W06
-    .byte VOL  , 52
+    .byte VOL  , 52*mus_title_mvl/mxv
     .byte W06
     .byte    Gs2
     .byte    N06, Bn0, v112
     .byte    N02, Fs1, v072
     .byte W06
-    .byte VOL  , 59
+    .byte VOL  , 59*mus_title_mvl/mxv
     .byte W06
     .byte    Ds3
     .byte    N02, Fs1, v052
     .byte W06
-    .byte VOL  , 67
+    .byte VOL  , 67*mus_title_mvl/mxv
     .byte W06
     .byte    As3
     .byte    N10, Ds1, v127
@@ -356,8 +365,8 @@ LABEL_080A319F:
     .word LABEL_080A311B
     .byte FINE
 
-Track_080A320B:
-    .byte KEYSH, 0
+mus_title_2:
+    .byte KEYSH, mus_title_key+0
     .byte VOICE, 5
     .byte VOL  , 56
     .byte XCMD , xIECV, 40, xIECL, 3
@@ -366,7 +375,7 @@ Track_080A320B:
     .byte LFODL, 14
     .byte MOD  , 3
     .byte MODT , 0
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte W80
     .byte W02
     .byte    N12, Bn3, v100
@@ -474,7 +483,7 @@ LABEL_080A3241:
     .byte EOT
     .byte VOL  , 28
     .byte W02
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N06, Cn4
     .byte W06
     .byte    Cn4, v040
@@ -489,7 +498,7 @@ LABEL_080A3241:
     .byte W06
     .byte    Cn5, v040
     .byte W18
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte VOL  , 56
     .byte    N06, Cn4, v100
     .byte W06
@@ -507,7 +516,7 @@ LABEL_080A3241:
 LABEL_080A32DF:
     .byte W12
     .byte VOL  , 75
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N06, Dn4, v100
     .byte W06
     .byte    Dn4, v040
@@ -520,7 +529,7 @@ LABEL_080A32DF:
     .byte W06
     .byte    Dn5, v040
     .byte W18
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, Dn4, v100
     .byte W06
     .byte    Dn4, v040
@@ -538,7 +547,7 @@ LABEL_080A32DF:
     .word LABEL_080A32DF
 LABEL_080A3312:
     .byte W12
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N06, Cn4, v100
     .byte W06
     .byte    Cn4, v040
@@ -551,7 +560,7 @@ LABEL_080A3312:
     .byte W06
     .byte    Cn5, v040
     .byte W18
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, Cn4, v100
     .byte W06
     .byte    Cn4, v040
@@ -568,7 +577,7 @@ LABEL_080A3312:
     .byte PATT
     .word LABEL_080A3312
     .byte W12
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N06, Dn4, v100
     .byte W06
     .byte    Dn4, v040
@@ -581,7 +590,7 @@ LABEL_080A3312:
     .byte W06
     .byte    Dn5, v040
     .byte W18
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, Dn4, v100
     .byte W06
     .byte    Dn4, v040
@@ -604,11 +613,11 @@ LABEL_080A3312:
     .word LABEL_080A32DF
     .byte FINE
 
-Track_080A3383:
-    .byte KEYSH, 0
+mus_title_3:
+    .byte KEYSH, mus_title_key+0
     .byte VOICE, 30
     .byte VOL  , 113
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte BENDR, 12
     .byte W84
     .byte    N04, Gs3, v052
@@ -989,11 +998,11 @@ LABEL_080A355D:
     .word LABEL_080A3534
     .byte FINE
 
-Track_080A359A:
-    .byte KEYSH, 0
+mus_title_4:
+    .byte KEYSH, mus_title_key+0
     .byte VOICE, 15
     .byte VOL  , 103
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte XCMD , xIECV, 40, xIECL, 3
     .byte BENDR, 12
     .byte LFOS , 28
@@ -1237,11 +1246,11 @@ LABEL_080A36E0:
     .word LABEL_080A368F
     .byte FINE
 
-Track_080A3715:
-    .byte KEYSH, 0
+mus_title_5:
+    .byte KEYSH, mus_title_key+0
     .byte VOICE, 2
     .byte VOL  , 94
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte XCMD , xIECV, 40, xIECL, 3
     .byte BENDR, 12
     .byte LFOS , 31
@@ -1478,11 +1487,11 @@ LABEL_080A37DD:
     .word LABEL_080A37DD
     .byte FINE
 
-Track_080A3874:
-    .byte KEYSH, 0
+mus_title_6:
+    .byte KEYSH, mus_title_key+0
     .byte W06
     .byte VOICE, 27
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte W06
     .byte VOL  , 0
     .byte BENDR, 12
@@ -1591,14 +1600,14 @@ Track_080A3874:
 LABEL_080A3900:
     .byte VOICE, 22
     .byte VOL  , 75
-    .byte BEND , 64
+    .byte BEND , c_v+0
     .byte TIE, Dn3, v040
     .byte TIE, Fs3
     .byte W96
 LABEL_080A390C:
     .byte W84
     .byte W02
-    .byte BEND , 63
+    .byte BEND , c_v-1
     .byte W03
     .byte    Dn3
     .byte W02
@@ -1617,13 +1626,13 @@ LABEL_080A390C:
     .byte W96
     .byte W96
     .byte EOT, Dn3, v066
-    .byte BEND , 64
+    .byte BEND , c_v+0
     .byte TIE, Dn3, v040
     .byte TIE, Fs3
     .byte W96
     .byte PATT
     .word LABEL_080A390C
-    .byte BEND , 53
+    .byte BEND , c_v-11
     .byte W96
     .byte W96
     .byte EOT, Dn3, v066
@@ -1634,14 +1643,16 @@ LABEL_080A390C:
     .align 2, 0
 
 global_label mus_title
-    .byte 6
-    .byte 0
-    .byte 0
-    .byte 163
-    .word voicegroup010
-    .word Track_080A2F38
-    .word Track_080A320B
-    .word Track_080A3383
-    .word Track_080A359A
-    .word Track_080A3715
-    .word Track_080A3874
+    .byte 6 @ NumTrks
+    .byte 0 @ NumBlks
+    .byte mus_title_pri
+    .byte mus_title_rev
+
+    .word mus_title_grp
+
+    .word mus_title_1
+    .word mus_title_2
+    .word mus_title_3
+    .word mus_title_4
+    .word mus_title_5
+    .word mus_title_6

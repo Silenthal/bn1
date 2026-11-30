@@ -1,9 +1,18 @@
+    .equ SongHeader_080C6D24_grp, voicegroup115
+    .equ SongHeader_080C6D24_pri, 255
+    .equ SongHeader_080C6D24_rev, reverb_set-128
+    .equ SongHeader_080C6D24_mvl, 127
+    .equ SongHeader_080C6D24_key, 0
+    .equ SongHeader_080C6D24_tbs, 1
+    .equ SongHeader_080C6D24_exg, 0
+    .equ SongHeader_080C6D24_cmp, 1
+
 Track_080C6C60:
-    .byte KEYSH, 0
-    .byte TEMPO, 75
+    .byte KEYSH, SongHeader_080C6D24_key+0
+    .byte TEMPO, 150*SongHeader_080C6D24_tbs/2
     .byte VOICE, 0
-    .byte VOL  , 127
-    .byte PAN  , 64
+    .byte VOL  , 127*SongHeader_080C6D24_mvl/mxv
+    .byte PAN  , c_v+0
     .byte    N13, Cn7, v127
     .byte W14
     .byte    Cn7, v064
@@ -17,14 +26,14 @@ Track_080C6C60:
     .byte FINE
 
 Track_080C6C7B:
-    .byte KEYSH, 0
+    .byte KEYSH, SongHeader_080C6D24_key+0
     .byte VOICE, 1
-    .byte VOL  , 127
-    .byte PAN  , 64
+    .byte VOL  , 127*SongHeader_080C6D24_mvl/mxv
+    .byte PAN  , c_v+0
     .byte BENDR, 72
     .byte    N13, Cn6, v127
     .byte W01
-    .byte BEND , 64
+    .byte BEND , c_v+0
     .byte W01
     .byte    As2
     .byte W01
@@ -52,7 +61,7 @@ Track_080C6C7B:
     .byte W01
     .byte    N13, Cn6, v064
     .byte W01
-    .byte BEND , 64
+    .byte BEND , c_v+0
     .byte W01
     .byte    As2
     .byte W01
@@ -80,7 +89,7 @@ Track_080C6C7B:
     .byte W01
     .byte    N13, Cn6, v032
     .byte W01
-    .byte BEND , 64
+    .byte BEND , c_v+0
     .byte W01
     .byte    As2
     .byte W01
@@ -108,7 +117,7 @@ Track_080C6C7B:
     .byte W01
     .byte    N13, Cn6, v016
     .byte W01
-    .byte BEND , 64
+    .byte BEND , c_v+0
     .byte W01
     .byte    As2
     .byte W01
@@ -136,7 +145,7 @@ Track_080C6C7B:
     .byte W01
     .byte    N13, Cn6, v008
     .byte W01
-    .byte BEND , 64
+    .byte BEND , c_v+0
     .byte W01
     .byte    As2
     .byte W01
@@ -167,10 +176,10 @@ Track_080C6C7B:
     .align 2, 0
 
 global_label SongHeader_080C6D24
-    .byte 2
-    .byte 0
-    .byte 255
-    .byte 0
-    .word voicegroup115
+    .byte 2 @ NumTrks
+    .byte 0 @ NumBlks
+    .byte SongHeader_080C6D24_pri @ Priority
+    .byte SongHeader_080C6D24_rev @Reverb
+    .word SongHeader_080C6D24_grp
     .word Track_080C6C60
     .word Track_080C6C7B

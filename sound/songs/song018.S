@@ -1,10 +1,19 @@
+    .equ mus_game_over_grp, voicegroup028
+    .equ mus_game_over_pri, 0
+    .equ mus_game_over_rev, reverb_set+35
+    .equ mus_game_over_mvl, 127
+    .equ mus_game_over_key, 0
+    .equ mus_game_over_tbs, 1
+    .equ mus_game_over_exg, 0
+    .equ mus_game_over_cmp, 1
+
 Track_080AEFFC:
-    .byte KEYSH, 0
-    .byte TEMPO, 63
+    .byte KEYSH, mus_game_over_key+0
+    .byte TEMPO, 126*mus_game_over_tbs/2
     .byte W12
     .byte VOICE, 0
-    .byte VOL  , 120
-    .byte PAN  , 64
+    .byte VOL  , 120*mus_game_over_mvl/mxv
+    .byte PAN  , c_v+0
     .byte    N06, Bn0, v112
     .byte    N06, Dn1, v120
     .byte    N36, Cs2, v060
@@ -28,19 +37,19 @@ Track_080AEFFC:
     .byte FINE
 
 Track_080AF02E:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_game_over_key+0
     .byte W02
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte W03
     .byte VOICE, 14
     .byte W02
-    .byte VOL  , 94
+    .byte VOL  , 94*mus_game_over_mvl/mxv
     .byte W05
     .byte BENDR, 12
-    .byte BEND , 59
+    .byte BEND , c_v-5
     .byte    N15, Cs3, v100
     .byte W01
-    .byte BEND , 61
+    .byte BEND , c_v-3
     .byte W01
     .byte    En3
     .byte W13
@@ -58,11 +67,11 @@ Track_080AF02E:
     .byte FINE
 
 Track_080AF05B:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_game_over_key+0
     .byte W12
     .byte VOICE, 5
-    .byte VOL  , 94
-    .byte PAN  , 0
+    .byte VOL  , 94*mus_game_over_mvl/mxv
+    .byte PAN  , c_v-64
     .byte LFOS , 28
     .byte LFODL, 14
     .byte MODT , 0
@@ -80,7 +89,7 @@ Track_080AF05B:
     .byte W03
     .byte    As4, v012
     .byte W03
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, Gs4, v100
     .byte W03
     .byte    Gs4, v040
@@ -97,10 +106,10 @@ Track_080AF05B:
     .byte W03
     .byte    Gs4, v008
     .byte W03
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte TIE, Ds4, v052
     .byte W06
-    .byte VOL  , 94
+    .byte VOL  , 94*mus_game_over_mvl/mxv
     .byte W36
     .byte W14
     .byte    Fs5
@@ -150,15 +159,15 @@ Track_080AF05B:
     .byte    EnM2
     .byte W02
     .byte EOT
-    .byte VOL  , 0
+    .byte VOL  , 0*mus_game_over_mvl/mxv
     .byte FINE
 
 Track_080AF0D8:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_game_over_key+0
     .byte W01
-    .byte VOL  , 47
+    .byte VOL  , 47*mus_game_over_mvl/mxv
     .byte W01
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte W01
     .byte VOICE, 2
     .byte W01
@@ -184,7 +193,7 @@ Track_080AF0D8:
     .byte W03
     .byte    Ds4, v012
     .byte W03
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, Bn3, v100
     .byte W03
     .byte    Bn3, v040
@@ -201,10 +210,10 @@ Track_080AF0D8:
     .byte W03
     .byte    Bn3, v008
     .byte W03
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte TIE, As3, v052
     .byte W06
-    .byte VOL  , 47
+    .byte VOL  , 47*mus_game_over_mvl/mxv
     .byte W32
     .byte    As1
     .byte W04
@@ -252,17 +261,17 @@ Track_080AF0D8:
     .byte    FsM2
     .byte W02
     .byte EOT
-    .byte VOL  , 0
+    .byte VOL  , 0*mus_game_over_mvl/mxv
     .byte FINE
 
 Track_080AF15B:
     .byte VOL  , 120
-    .byte KEYSH, 0
+    .byte KEYSH, mus_game_over_key+0
     .byte    N03, Dn3, v040
     .byte W03
     .byte VOICE, 21
     .byte VOL  , 113
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N03, Ds3
     .byte W03
     .byte    Fn3
@@ -324,11 +333,11 @@ Track_080AF15B:
     .align 2, 0
 
 global_label mus_game_over
-    .byte 5
-    .byte 0
-    .byte 0
-    .byte 163
-    .word voicegroup028
+    .byte 5 @ NumTrks
+    .byte 0 @ NumBlks
+    .byte mus_game_over_pri @ Priority
+    .byte mus_game_over_rev @Reverb
+    .word mus_game_over_grp
     .word Track_080AEFFC
     .word Track_080AF02E
     .word Track_080AF05B

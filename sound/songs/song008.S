@@ -1,10 +1,19 @@
+    .equ mus_boundless_network_grp, voicegroup018
+    .equ mus_boundless_network_pri, 0
+    .equ mus_boundless_network_rev, reverb_set+45
+    .equ mus_boundless_network_mvl, 127
+    .equ mus_boundless_network_key, 0
+    .equ mus_boundless_network_tbs, 1
+    .equ mus_boundless_network_exg, 0
+    .equ mus_boundless_network_cmp, 1
+
 Track_080A74D4:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_boundless_network_key+0
 LABEL_080A74D6:
-    .byte TEMPO, 70
+    .byte TEMPO, 140*mus_boundless_network_tbs/2
     .byte VOICE, 23
-    .byte VOL  , 113
-    .byte PAN  , 64
+    .byte VOL  , 113*mus_boundless_network_mvl/mxv
+    .byte PAN  , c_v+0
     .byte XCMD , xIECV, 20, xIECL, 2
     .byte    N06, Cn1, v120
     .byte    N02, Fs1, v060
@@ -765,14 +774,14 @@ LABEL_080A76A9:
     .byte FINE
 
 Track_080A7A93:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_boundless_network_key+0
 LABEL_080A7A95:
     .byte W02
     .byte VOICE, 1
     .byte W02
-    .byte VOL  , 113
+    .byte VOL  , 113*mus_boundless_network_mvl/mxv
     .byte W02
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte W02
     .byte W02
     .byte XCMD , xIECV, 40
@@ -949,7 +958,7 @@ LABEL_080A7B5F:
     .byte W12
     .byte PATT
     .word LABEL_080A7B5F
-    .byte VOL  , 37
+    .byte VOL  , 37*mus_boundless_network_mvl/mxv
     .byte W10
     .byte    N04, As4, v100
     .byte W06
@@ -973,12 +982,12 @@ LABEL_080A7B5F:
     .byte W06
     .byte    N02, Fn4
     .byte W02
-    .byte VOL  , 113
+    .byte VOL  , 113*mus_boundless_network_mvl/mxv
     .byte    N21, Cs1
     .byte W24
     .byte PATT
     .word LABEL_080A7B5F
-    .byte VOL  , 37
+    .byte VOL  , 37*mus_boundless_network_mvl/mxv
     .byte W10
     .byte    N04, As4, v100
     .byte W06
@@ -1015,11 +1024,11 @@ LABEL_080A7B5F:
     .byte FINE
 
 Track_080A7C03:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_boundless_network_key+0
 LABEL_080A7C05:
     .byte VOICE, 22
-    .byte VOL  , 113
-    .byte PAN  , 64
+    .byte VOL  , 113*mus_boundless_network_mvl/mxv
+    .byte PAN  , c_v+0
     .byte XCMD , xIECV, 40, xIECL, 3
     .byte BENDR, 12
     .byte LFOS , 28
@@ -1071,18 +1080,18 @@ LABEL_080A7C05:
     .byte TIE, Cs3
     .byte W96
     .byte W78
-    .byte BEND , 70
+    .byte BEND , c_v+6
     .byte W06
     .byte    Ds4
     .byte W06
     .byte    An4
     .byte W06
     .byte EOT
-    .byte VOL  , 120
-    .byte BEND , 64
+    .byte VOL  , 120*mus_boundless_network_mvl/mxv
+    .byte BEND , c_v+0
     .byte TIE, Fn3
     .byte W54
-    .byte VOL  , 116
+    .byte VOL  , 116*mus_boundless_network_mvl/mxv
     .byte W06
     .byte    Ds7
     .byte W06
@@ -1142,14 +1151,14 @@ LABEL_080A7C05:
     .byte FINE
 
 Track_080A7C9E:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_boundless_network_key+0
 LABEL_080A7CA0:
     .byte W02
     .byte VOICE, 15
     .byte W02
     .byte VOL  , 75
     .byte W02
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte W02
     .byte W02
     .byte XCMD , xIECV, 40
@@ -1167,7 +1176,7 @@ LABEL_080A7CA0:
     .byte W02
     .byte MODT , 0
     .byte W48
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, Fn3, v100
     .byte W06
     .byte    Fn4
@@ -1178,7 +1187,7 @@ LABEL_080A7CA0:
     .byte W06
 LABEL_080A7CCE:
     .byte W72
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N03, Fn3, v100
     .byte W06
     .byte    Fn4
@@ -1190,7 +1199,7 @@ LABEL_080A7CCE:
     .byte PEND
 LABEL_080A7CDC:
     .byte W72
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N03, Fn3, v100
     .byte W06
     .byte    Fn4
@@ -1226,7 +1235,7 @@ LABEL_080A7CDC:
     .word LABEL_080A7CDC
     .byte PATT
     .word LABEL_080A7CCE
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N04, Cn5, v100
     .byte W06
     .byte    Gn5
@@ -1417,14 +1426,14 @@ LABEL_080A7CDC:
     .byte FINE
 
 Track_080A7E1D:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_boundless_network_key+0
 LABEL_080A7E1F:
     .byte W02
     .byte VOICE, 5
     .byte W02
     .byte VOL  , 120
     .byte W02
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte W02
     .byte W02
     .byte XCMD , xIECV, 40
@@ -1633,11 +1642,11 @@ LABEL_080A7ED4:
     .align 2, 0
 
 global_label mus_boundless_network
-    .byte 5
-    .byte 0
-    .byte 0
-    .byte 173
-    .word voicegroup018
+    .byte 5 @ NumTrks
+    .byte 0 @ NumBlks
+    .byte mus_boundless_network_pri @ Priority
+    .byte mus_boundless_network_rev @Reverb
+    .word mus_boundless_network_grp
     .word Track_080A74D4
     .word Track_080A7A93
     .word Track_080A7C03

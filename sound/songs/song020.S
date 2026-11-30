@@ -1,10 +1,19 @@
+    .equ mus_school_grp, voicegroup030
+    .equ mus_school_pri, 0
+    .equ mus_school_rev, reverb_set+35
+    .equ mus_school_mvl, 127
+    .equ mus_school_key, 0
+    .equ mus_school_tbs, 1
+    .equ mus_school_exg, 0
+    .equ mus_school_cmp, 1
+
 Track_080B0230:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_school_key+0
 LABEL_080B0232:
-    .byte TEMPO, 50
+    .byte TEMPO, 100*mus_school_tbs/2
     .byte VOICE, 0
-    .byte VOL  , 120
-    .byte PAN  , 64
+    .byte VOL  , 120*mus_school_mvl/mxv
+    .byte PAN  , c_v+0
     .byte XCMD , xIECV, 20, xIECL, 2
     .byte    N06, Bn0, v112
     .byte    N36, Cs2, v060
@@ -292,11 +301,11 @@ LABEL_080B0353:
     .byte FINE
 
 Track_080B048B:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_school_key+0
 LABEL_080B048D:
     .byte VOICE, 15
-    .byte VOL  , 94
-    .byte PAN  , 64
+    .byte VOL  , 94*mus_school_mvl/mxv
+    .byte PAN  , c_v+0
     .byte XCMD , xIECV, 40, xIECL, 3
     .byte    N11, Ds2, v120
     .byte W12
@@ -505,11 +514,11 @@ LABEL_080B0554:
     .byte FINE
 
 Track_080B05E5:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_school_key+0
 LABEL_080B05E7:
     .byte VOICE, 6
-    .byte VOL  , 94
-    .byte PAN  , 64
+    .byte VOL  , 94*mus_school_mvl/mxv
+    .byte PAN  , c_v+0
     .byte LFOS , 28
     .byte LFODL, 14
     .byte BENDR, 12
@@ -639,7 +648,7 @@ LABEL_080B0682:
     .word LABEL_080B0682
 LABEL_080B06B6:
     .byte W12
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N06, Cn4, v100
     .byte W06
     .byte    Cn4, v040
@@ -690,7 +699,7 @@ LABEL_080B06E5:
     .byte W06
     .byte    Cn4, v040
     .byte W06
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, Gn4, v080
     .byte W06
     .byte    Fs4
@@ -706,7 +715,7 @@ LABEL_080B06E5:
     .byte PEND
 LABEL_080B0716:
     .byte W12
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N06, Cn4, v100
     .byte W06
     .byte    Cn4, v040
@@ -756,7 +765,7 @@ LABEL_080B0716:
     .byte W06
     .byte    En4, v040
     .byte W06
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, En4, v080
     .byte W06
     .byte    Fn4
@@ -816,11 +825,11 @@ LABEL_080B0716:
     .byte FINE
 
 Track_080B07C3:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_school_key+0
 LABEL_080B07C5:
     .byte VOICE, 1
-    .byte VOL  , 85
-    .byte PAN  , 0
+    .byte VOL  , 85*mus_school_mvl/mxv
+    .byte PAN  , c_v-64
     .byte LFOS , 28
     .byte LFODL, 14
     .byte BENDR, 12
@@ -840,7 +849,7 @@ LABEL_080B07C5:
     .byte W06
     .byte    Fn4, v040
     .byte W18
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, Cn4, v100
     .byte W06
     .byte    Cn4, v040
@@ -854,7 +863,7 @@ LABEL_080B07C5:
     .byte    An3, v040
     .byte W06
     .byte W12
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N06, Gs3, v100
     .byte W06
     .byte    Gs3, v040
@@ -867,7 +876,7 @@ LABEL_080B07C5:
     .byte W06
     .byte    Cn4, v040
     .byte W18
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, An3, v100
     .byte W06
     .byte    An3, v040
@@ -881,7 +890,7 @@ LABEL_080B07C5:
     .byte    An3, v040
     .byte W06
     .byte W12
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N06, Fn4, v100
     .byte W06
     .byte    Fn4, v040
@@ -894,7 +903,7 @@ LABEL_080B07C5:
     .byte W06
     .byte    Fn4, v040
     .byte W18
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, Cn4, v100
     .byte W06
     .byte    Cn4, v040
@@ -907,7 +916,7 @@ LABEL_080B07C5:
     .byte W06
     .byte    An3, v040
     .byte W06
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N06, Gs3, v100
     .byte W06
     .byte    Gs3, v040
@@ -1062,7 +1071,7 @@ LABEL_080B0921:
     .byte W06
     .byte    En4, v080
     .byte W06
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N06, Ds4
     .byte W06
     .byte    En4
@@ -1076,7 +1085,7 @@ LABEL_080B0921:
     .byte PEND
 LABEL_080B0952:
     .byte W12
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N06, Gn3, v072
     .byte W06
     .byte    Gn3, v032
@@ -1126,7 +1135,7 @@ LABEL_080B0952:
     .byte W06
     .byte    Cn4, v032
     .byte W06
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N06, Cn4, v080
     .byte W06
     .byte    Dn4
@@ -1140,7 +1149,7 @@ LABEL_080B0952:
     .byte    Cn4, v040
     .byte W06
     .byte W12
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N06, Gn3, v072
     .byte W06
     .byte    Gn3, v032
@@ -1214,11 +1223,11 @@ LABEL_080B0952:
     .byte FINE
 
 Track_080B0A27:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_school_key+0
 LABEL_080B0A29:
     .byte VOICE, 20
-    .byte VOL  , 56
-    .byte PAN  , 64
+    .byte VOL  , 56*mus_school_mvl/mxv
+    .byte PAN  , c_v+0
     .byte LFOS , 28
     .byte LFODL, 14
     .byte MOD  , 3
@@ -1289,11 +1298,11 @@ LABEL_080B0A7C:
     .align 2, 0
 
 global_label mus_school
-    .byte 5
-    .byte 0
-    .byte 0
-    .byte 163
-    .word voicegroup030
+    .byte 5 @ NumTrks
+    .byte 0 @ NumBlks
+    .byte mus_school_pri @ Priority
+    .byte mus_school_rev @Reverb
+    .word mus_school_grp
     .word Track_080B0230
     .word Track_080B048B
     .word Track_080B05E5

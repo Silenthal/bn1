@@ -1,10 +1,19 @@
+    .equ mus_cold_and_silent_grp, voicegroup020
+    .equ mus_cold_and_silent_pri, 0
+    .equ mus_cold_and_silent_rev, reverb_set+45
+    .equ mus_cold_and_silent_mvl, 127
+    .equ mus_cold_and_silent_key, 0
+    .equ mus_cold_and_silent_tbs, 1
+    .equ mus_cold_and_silent_exg, 0
+    .equ mus_cold_and_silent_cmp, 1
+
 Track_080A8E18:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_cold_and_silent_key+0
 LABEL_080A8E1A:
-    .byte TEMPO, 66
+    .byte TEMPO, 132*mus_cold_and_silent_tbs/2
     .byte VOICE, 0
-    .byte VOL  , 120
-    .byte PAN  , 64
+    .byte VOL  , 120*mus_cold_and_silent_mvl/mxv
+    .byte PAN  , c_v+0
     .byte XCMD , xIECV, 20, xIECL, 2
     .byte    N06, Bn0, v112
     .byte    N36, Cs2, v060
@@ -209,11 +218,11 @@ LABEL_080A8EAE:
     .byte FINE
 
 Track_080A8FB4:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_cold_and_silent_key+0
 LABEL_080A8FB6:
     .byte VOICE, 15
-    .byte VOL  , 113
-    .byte PAN  , 64
+    .byte VOL  , 113*mus_cold_and_silent_mvl/mxv
+    .byte PAN  , c_v+0
     .byte XCMD , xIECV, 40, xIECL, 3
     .byte BENDR, 12
     .byte LFOS , 28
@@ -435,11 +444,11 @@ LABEL_080A9007:
     .byte FINE
 
 Track_080A912F:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_cold_and_silent_key+0
 LABEL_080A9131:
     .byte VOICE, 31
-    .byte VOL  , 94
-    .byte PAN  , 64
+    .byte VOL  , 94*mus_cold_and_silent_mvl/mxv
+    .byte PAN  , c_v+0
     .byte XCMD , xIECV, 40, xIECL, 3
     .byte BENDR, 12
     .byte LFOS , 28
@@ -610,11 +619,11 @@ LABEL_080A91AF:
     .byte FINE
 
 Track_080A9259:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_cold_and_silent_key+0
 LABEL_080A925B:
     .byte VOICE, 2
-    .byte VOL  , 37
-    .byte PAN  , 0
+    .byte VOL  , 37*mus_cold_and_silent_mvl/mxv
+    .byte PAN  , c_v-64
     .byte XCMD , xIECV, 40, xIECL, 3
     .byte BENDR, 12
     .byte LFOS , 28
@@ -670,7 +679,7 @@ LABEL_080A9295:
     .byte W84
     .byte W02
     .byte W64
-    .byte VOL  , 33
+    .byte VOL  , 33*mus_cold_and_silent_mvl/mxv
     .byte W06
     .byte    En0
     .byte W06
@@ -686,7 +695,7 @@ LABEL_080A9295:
     .byte    EnM2
     .byte W06
     .byte EOT
-    .byte VOL  , 37
+    .byte VOL  , 37*mus_cold_and_silent_mvl/mxv
     .byte    N36, Cn4
     .byte W36
     .byte TIE, Gn4
@@ -722,7 +731,7 @@ LABEL_080A9295:
     .byte W84
     .byte W02
     .byte W30
-    .byte VOL  , 33
+    .byte VOL  , 33*mus_cold_and_silent_mvl/mxv
     .byte W06
     .byte    En0
     .byte W06
@@ -737,7 +746,7 @@ LABEL_080A9295:
     .byte    EnM2
     .byte W06
     .byte EOT
-    .byte VOL  , 37
+    .byte VOL  , 37*mus_cold_and_silent_mvl/mxv
     .byte    N05, Gn3
     .byte W06
     .byte    An3
@@ -853,11 +862,11 @@ LABEL_080A9295:
     .byte FINE
 
 Track_080A93A4:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_cold_and_silent_key+0
 LABEL_080A93A6:
     .byte VOICE, 5
     .byte VOL  , 66
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte XCMD , xIECV, 40, xIECL, 3
     .byte BENDR, 12
     .byte LFOS , 31
@@ -1071,11 +1080,11 @@ LABEL_080A93A6:
     .byte FINE
 
 Track_080A94D3:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_cold_and_silent_key+0
 LABEL_080A94D5:
     .byte VOICE, 20
     .byte VOL  , 113
-    .byte PAN  , 10
+    .byte PAN  , c_v-54
     .byte XCMD , xIECV, 40, xIECL, 3
     .byte BENDR, 12
     .byte LFOS , 28
@@ -1097,28 +1106,28 @@ LABEL_080A94D5:
     .byte    N12
     .byte W24
 LABEL_080A94FF:
-    .byte PAN  , 117
+    .byte PAN  , c_v+53
     .byte    N12, Gn2, v060
     .byte W12
     .byte    Gn2, v032
     .byte W12
     .byte    Gn2, v012
     .byte W12
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N12, Cn2, v060
     .byte W12
     .byte    Cn2, v032
     .byte W12
     .byte    Cn2, v012
     .byte W12
-    .byte PAN  , 10
+    .byte PAN  , c_v-54
     .byte    N12, Gn2, v060
     .byte W12
     .byte    Gn2, v032
     .byte W12
     .byte PEND
 LABEL_080A9521:
-    .byte PAN  , 117
+    .byte PAN  , c_v+53
     .byte    N12, Fs2, v060
     .byte W12
     .byte    Fs2, v032
@@ -1135,28 +1144,28 @@ LABEL_080A9521:
     .byte W24
     .byte PEND
 LABEL_080A9539:
-    .byte PAN  , 10
+    .byte PAN  , c_v-54
     .byte    N12, Fs2, v060
     .byte W12
     .byte    Fs2, v032
     .byte W12
     .byte    Fs2, v012
     .byte W12
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N12, Dn2, v060
     .byte W12
     .byte    Dn2, v032
     .byte W12
     .byte    Dn2, v012
     .byte W12
-    .byte PAN  , 117
+    .byte PAN  , c_v+53
     .byte    N12, Fs2, v060
     .byte W12
     .byte    Fs2, v032
     .byte W12
     .byte PEND
 LABEL_080A955B:
-    .byte PAN  , 10
+    .byte PAN  , c_v-54
     .byte    N12, Gn2, v060
     .byte W12
     .byte    Gn2, v032
@@ -1175,7 +1184,7 @@ LABEL_080A955B:
     .byte PATT
     .word LABEL_080A94FF
 LABEL_080A9578:
-    .byte PAN  , 117
+    .byte PAN  , c_v+53
     .byte    N12, An2, v060
     .byte W12
     .byte    An2, v032
@@ -1192,21 +1201,21 @@ LABEL_080A9578:
     .byte W24
     .byte PEND
 LABEL_080A9590:
-    .byte PAN  , 10
+    .byte PAN  , c_v-54
     .byte    N12, An2, v060
     .byte W12
     .byte    An2, v032
     .byte W12
     .byte    An2, v012
     .byte W12
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N12, Fs2, v060
     .byte W12
     .byte    Fs2, v032
     .byte W12
     .byte    Fs2, v012
     .byte W12
-    .byte PAN  , 117
+    .byte PAN  , c_v+53
     .byte    N12, Fs2, v060
     .byte W12
     .byte    Fs2, v032
@@ -1242,7 +1251,7 @@ LABEL_080A9590:
     .word LABEL_080A94FF
     .byte PATT
     .word LABEL_080A9578
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N12, Cn2, v072
     .byte W12
     .byte    Cn2, v040
@@ -1326,11 +1335,11 @@ LABEL_080A9590:
     .align 2, 0
 
 global_label mus_cold_and_silent
-    .byte 6
-    .byte 0
-    .byte 0
-    .byte 173
-    .word voicegroup020
+    .byte 6 @ NumTrks
+    .byte 0 @ NumBlks
+    .byte mus_cold_and_silent_pri @ Priority
+    .byte mus_cold_and_silent_rev @Reverb
+    .word mus_cold_and_silent_grp
     .word Track_080A8E18
     .word Track_080A8FB4
     .word Track_080A912F

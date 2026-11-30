@@ -1,9 +1,18 @@
+    .equ SongHeader_080BF2A0_grp, voicegroup182
+    .equ SongHeader_080BF2A0_pri, 64
+    .equ SongHeader_080BF2A0_rev, reverb_set-128
+    .equ SongHeader_080BF2A0_mvl, 127
+    .equ SongHeader_080BF2A0_key, 0
+    .equ SongHeader_080BF2A0_tbs, 1
+    .equ SongHeader_080BF2A0_exg, 0
+    .equ SongHeader_080BF2A0_cmp, 1
+
 Track_080BF290:
-    .byte KEYSH, 0
-    .byte TEMPO, 75
+    .byte KEYSH, SongHeader_080BF2A0_key+0
+    .byte TEMPO, 150*SongHeader_080BF2A0_tbs/2
     .byte VOICE, 0
-    .byte VOL  , 127
-    .byte PAN  , 64
+    .byte VOL  , 127*SongHeader_080BF2A0_mvl/mxv
+    .byte PAN  , c_v+0
     .byte    N30, Cn4, v127
     .byte W30
     .byte FINE
@@ -11,9 +20,9 @@ Track_080BF290:
     .align 2, 0
 
 global_label SongHeader_080BF2A0
-    .byte 1
-    .byte 0
-    .byte 64
-    .byte 0
-    .word voicegroup182
+    .byte 1 @ NumTrks
+    .byte 0 @ NumBlks
+    .byte SongHeader_080BF2A0_pri @ Priority
+    .byte SongHeader_080BF2A0_rev @Reverb
+    .word SongHeader_080BF2A0_grp
     .word Track_080BF290

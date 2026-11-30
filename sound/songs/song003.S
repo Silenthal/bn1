@@ -1,10 +1,19 @@
+    .equ mus_suspicious_mood_grp, voicegroup013
+    .equ mus_suspicious_mood_pri, 0
+    .equ mus_suspicious_mood_rev, reverb_set+35
+    .equ mus_suspicious_mood_mvl, 127
+    .equ mus_suspicious_mood_key, 0
+    .equ mus_suspicious_mood_tbs, 1
+    .equ mus_suspicious_mood_exg, 0
+    .equ mus_suspicious_mood_cmp, 1
+
 Track_080A4AD0:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_suspicious_mood_key+0
 LABEL_080A4AD2:
-    .byte TEMPO, 75
+    .byte TEMPO, 150*mus_suspicious_mood_tbs/2
     .byte VOICE, 0
-    .byte VOL  , 120
-    .byte PAN  , 64
+    .byte VOL  , 120*mus_suspicious_mood_mvl/mxv
+    .byte PAN  , c_v+0
     .byte XCMD , xIECL, 0, xIECL, 0
     .byte BENDR, 12
     .byte LFOS , 0
@@ -225,11 +234,11 @@ LABEL_080A4BC7:
     .byte FINE
 
 Track_080A4C52:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_suspicious_mood_key+0
 LABEL_080A4C54:
     .byte VOICE, 14
-    .byte VOL  , 94
-    .byte PAN  , 64
+    .byte VOL  , 94*mus_suspicious_mood_mvl/mxv
+    .byte PAN  , c_v+0
     .byte XCMD , xIECL, 0, xIECL, 0
     .byte BENDR, 12
     .byte LFOS , 0
@@ -270,7 +279,7 @@ LABEL_080A4C54:
     .byte    Gs3, v040
     .byte W06
 LABEL_080A4C9C:
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N06, En2, v120
     .byte W06
     .byte    En2, v060
@@ -287,7 +296,7 @@ LABEL_080A4C9C:
     .byte W06
     .byte    Gs3, v060
     .byte W06
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, En2, v120
     .byte W06
     .byte    En2, v060
@@ -306,7 +315,7 @@ LABEL_080A4C9C:
     .byte W06
     .byte PEND
 LABEL_080A4CD3:
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N06, En2, v100
     .byte W06
     .byte    En2, v040
@@ -389,12 +398,12 @@ LABEL_080A4CD3:
     .byte FINE
 
 Track_080A4D5C:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_suspicious_mood_key+0
 LABEL_080A4D5E:
     .byte W48
     .byte VOICE, 5
-    .byte VOL  , 85
-    .byte PAN  , 64
+    .byte VOL  , 85*mus_suspicious_mood_mvl/mxv
+    .byte PAN  , c_v+0
     .byte XCMD , xIECL, 0, xIECL, 0
     .byte BENDR, 12
     .byte LFOS , 28
@@ -542,7 +551,7 @@ LABEL_080A4DAF:
     .byte W06
     .byte    N06
     .byte W06
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, Cs5, v080
     .byte W06
     .byte    Cs5, v040
@@ -559,7 +568,7 @@ LABEL_080A4DAF:
     .byte W06
     .byte    N06
     .byte W06
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N06, Cs5, v080
     .byte W06
     .byte    Cs5, v040
@@ -576,7 +585,7 @@ LABEL_080A4DAF:
     .byte W06
     .byte    N06
     .byte W06
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N06, Cs5, v080
     .byte W06
     .byte    Cs5, v040
@@ -598,12 +607,12 @@ LABEL_080A4DAF:
     .byte FINE
 
 Track_080A4E9F:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_suspicious_mood_key+0
 LABEL_080A4EA1:
     .byte W48
     .byte VOICE, 1
-    .byte VOL  , 47
-    .byte PAN  , 64
+    .byte VOL  , 47*mus_suspicious_mood_mvl/mxv
+    .byte PAN  , c_v+0
     .byte XCMD , xIECL, 0, xIECL, 0
     .byte BENDR, 12
     .byte LFOS , 28
@@ -751,7 +760,7 @@ LABEL_080A4EF2:
     .byte W06
     .byte    N06
     .byte W06
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, As4, v080
     .byte W06
     .byte    As4, v040
@@ -768,7 +777,7 @@ LABEL_080A4EF2:
     .byte W06
     .byte    N06
     .byte W06
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N06, Gs4, v080
     .byte W06
     .byte    Gs4, v040
@@ -785,7 +794,7 @@ LABEL_080A4EF2:
     .byte W06
     .byte    N06
     .byte W06
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N06, Gs4, v080
     .byte W06
     .byte    Gs4, v040
@@ -807,17 +816,17 @@ LABEL_080A4EF2:
     .byte FINE
 
 Track_080A4FE1:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_suspicious_mood_key+0
 LABEL_080A4FE3:
     .byte VOICE, 15
-    .byte VOL  , 75
+    .byte VOL  , 75*mus_suspicious_mood_mvl/mxv
     .byte BENDR, 12
-    .byte PAN  , 10
-    .byte BEND , 64
+    .byte PAN  , c_v-54
+    .byte BEND , c_v+0
     .byte TIE, Cn3, v040
     .byte TIE, Gs3
     .byte W12
-    .byte PAN  , 25
+    .byte PAN  , c_v-39
     .byte W12
     .byte    En1
     .byte W12
@@ -832,7 +841,7 @@ LABEL_080A4FE3:
     .byte    Gn7
     .byte W12
 LABEL_080A5002:
-    .byte PAN  , 115
+    .byte PAN  , c_v+51
     .byte W12
     .byte    En6
     .byte W12
@@ -851,11 +860,11 @@ LABEL_080A5002:
     .byte PEND
     .byte EOT, Cn3, v068
 LABEL_080A5017:
-    .byte PAN  , 115
+    .byte PAN  , c_v+51
     .byte TIE, As2, v040
     .byte TIE, En3
     .byte W12
-    .byte PAN  , 100
+    .byte PAN  , c_v+36
     .byte W12
     .byte    Cs5
     .byte W12
@@ -871,7 +880,7 @@ LABEL_080A5017:
     .byte W12
     .byte PEND
 LABEL_080A502F:
-    .byte PAN  , 10
+    .byte PAN  , c_v-54
     .byte W12
     .byte    Cs0
     .byte W12
@@ -889,11 +898,11 @@ LABEL_080A502F:
     .byte W12
     .byte PEND
     .byte EOT, As2, v064
-    .byte PAN  , 10
+    .byte PAN  , c_v-54
     .byte TIE, Cn3, v040
     .byte TIE, Gs3
     .byte W12
-    .byte PAN  , 25
+    .byte PAN  , c_v-39
     .byte W12
     .byte    En1
     .byte W12
@@ -916,7 +925,7 @@ LABEL_080A502F:
     .word LABEL_080A502F
     .byte PATT
     .word LABEL_080A5002
-    .byte PAN  , 10
+    .byte PAN  , c_v-54
     .byte W12
     .byte    Cs0
     .byte W12
@@ -925,7 +934,7 @@ LABEL_080A502F:
     .byte    Gn2
     .byte W12
     .byte    As3
-    .byte BEND , 64
+    .byte BEND , c_v+0
     .byte W04
     .byte    Fn3
     .byte W02
@@ -935,8 +944,8 @@ LABEL_080A502F:
     .byte W02
     .byte    Gs3
     .byte W02
-    .byte PAN  , 85
-    .byte BEND , 69
+    .byte PAN  , c_v+21
+    .byte BEND , c_v+5
     .byte W02
     .byte    As3
     .byte W02
@@ -948,8 +957,8 @@ LABEL_080A502F:
     .byte W02
     .byte    Dn4
     .byte W02
-    .byte PAN  , 100
-    .byte BEND , 75
+    .byte PAN  , c_v+36
+    .byte BEND , c_v+11
     .byte W02
     .byte    En4
     .byte W02
@@ -961,8 +970,8 @@ LABEL_080A502F:
     .byte W02
     .byte    Gs4
     .byte W02
-    .byte PAN  , 115
-    .byte BEND , 81
+    .byte PAN  , c_v+51
+    .byte BEND , c_v+17
     .byte W02
     .byte    As4
     .byte W03
@@ -980,11 +989,11 @@ LABEL_080A502F:
     .align 2, 0
 
 global_label mus_suspicious_mood
-    .byte 5
-    .byte 0
-    .byte 0
-    .byte 163
-    .word voicegroup013
+    .byte 5 @ NumTrks
+    .byte 0 @ NumBlks
+    .byte mus_suspicious_mood_pri @ Priority
+    .byte mus_suspicious_mood_rev @Reverb
+    .word mus_suspicious_mood_grp
     .word Track_080A4AD0
     .word Track_080A4C52
     .word Track_080A4D5C

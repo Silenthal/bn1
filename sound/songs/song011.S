@@ -1,9 +1,18 @@
+    .equ mus_red_or_blue_grp, voicegroup021
+    .equ mus_red_or_blue_pri, 0
+    .equ mus_red_or_blue_rev, reverb_set+35
+    .equ mus_red_or_blue_mvl, 127
+    .equ mus_red_or_blue_key, 0
+    .equ mus_red_or_blue_tbs, 1
+    .equ mus_red_or_blue_exg, 0
+    .equ mus_red_or_blue_cmp, 1
+
 Track_080A96A0:
-    .byte KEYSH, 0
-    .byte TEMPO, 57
+    .byte KEYSH, mus_red_or_blue_key+0
+    .byte TEMPO, 114*mus_red_or_blue_tbs/2
     .byte VOICE, 0
-    .byte VOL  , 120
-    .byte PAN  , 64
+    .byte VOL  , 120*mus_red_or_blue_mvl/mxv
+    .byte PAN  , c_v+0
     .byte XCMD , xIECV, 20, xIECL, 2
     .byte    N06, Bn0, v092
     .byte    N36, Cs2, v060
@@ -457,10 +466,10 @@ LABEL_080A97CE:
     .byte FINE
 
 Track_080A9A1A:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_red_or_blue_key+0
     .byte VOICE, 15
-    .byte VOL  , 120
-    .byte PAN  , 64
+    .byte VOL  , 120*mus_red_or_blue_mvl/mxv
+    .byte PAN  , c_v+0
     .byte BENDR, 12
     .byte XCMD , xIECV, 40, xIECL, 3
     .byte    N48, Fn4, v072
@@ -703,10 +712,10 @@ LABEL_080A9AD7:
     .byte FINE
 
 Track_080A9B8B:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_red_or_blue_key+0
     .byte VOICE, 6
-    .byte VOL  , 75
-    .byte PAN  , 64
+    .byte VOL  , 75*mus_red_or_blue_mvl/mxv
+    .byte PAN  , c_v+0
     .byte LFOS , 28
     .byte LFODL, 14
     .byte BENDR, 12
@@ -807,7 +816,7 @@ LABEL_080A9BE4:
     .byte    Gs3, v012
     .byte W12
 LABEL_080A9C10:
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, Ds5, v100
     .byte W06
     .byte    Ds4
@@ -824,7 +833,7 @@ LABEL_080A9C10:
     .byte W06
     .byte    Cn4
     .byte W06
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N06, Cs5
     .byte W06
     .byte    Cs4
@@ -843,7 +852,7 @@ LABEL_080A9C10:
     .byte W06
     .byte PEND
 LABEL_080A9C38:
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N05, As3, v100
     .byte W06
     .byte    N05
@@ -873,7 +882,7 @@ LABEL_080A9C38:
     .byte    Gs3, v012
     .byte W12
     .byte PEND
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, Gs4, v100
     .byte W06
     .byte    Fn5
@@ -890,7 +899,7 @@ LABEL_080A9C38:
     .byte W06
     .byte    Fn4
     .byte W06
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N06, En4
     .byte W06
     .byte    Cs5
@@ -913,7 +922,7 @@ LABEL_080A9C38:
     .word LABEL_080A9C10
     .byte PATT
     .word LABEL_080A9C38
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N06, Ds2, v100
     .byte W06
     .byte    Gs2
@@ -930,7 +939,7 @@ LABEL_080A9C38:
     .byte W06
     .byte    Cs4
     .byte W06
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N06, Ds4
     .byte W06
     .byte    Gs4
@@ -939,7 +948,7 @@ LABEL_080A9C38:
     .byte W06
     .byte    Cs5
     .byte W06
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, Ds5
     .byte W06
     .byte    Gs5
@@ -948,7 +957,7 @@ LABEL_080A9C38:
     .byte W06
     .byte    Ds6
     .byte W06
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N06, Gs4
     .byte W06
     .byte    As4
@@ -1150,10 +1159,10 @@ LABEL_080A9D21:
     .byte FINE
 
 Track_080A9DE3:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_red_or_blue_key+0
     .byte VOICE, 1
-    .byte VOL  , 66
-    .byte PAN  , 64
+    .byte VOL  , 66*mus_red_or_blue_mvl/mxv
+    .byte PAN  , c_v+0
     .byte LFOS , 28
     .byte LFODL, 14
     .byte BENDR, 12
@@ -1254,7 +1263,7 @@ LABEL_080A9E5B:
     .byte    Ds3, v012
     .byte W12
 LABEL_080A9E87:
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, An4, v100
     .byte W06
     .byte    An3
@@ -1271,7 +1280,7 @@ LABEL_080A9E87:
     .byte W06
     .byte    Fs3
     .byte W06
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N06, Gn4
     .byte W06
     .byte    Gn3
@@ -1290,7 +1299,7 @@ LABEL_080A9E87:
     .byte W06
     .byte PEND
 LABEL_080A9EAF:
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N05, Fn3, v100
     .byte W06
     .byte    N05
@@ -1320,7 +1329,7 @@ LABEL_080A9EAF:
     .byte    Ds3, v012
     .byte W12
     .byte PEND
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, Dn4, v100
     .byte W06
     .byte    Bn4
@@ -1337,7 +1346,7 @@ LABEL_080A9EAF:
     .byte W06
     .byte    Bn3
     .byte W06
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N06, As3
     .byte W06
     .byte    Gn4
@@ -1361,7 +1370,7 @@ LABEL_080A9EAF:
     .byte PATT
     .word LABEL_080A9EAF
     .byte W06
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N06, Ds2, v100
     .byte W06
     .byte    Gs2
@@ -1378,7 +1387,7 @@ LABEL_080A9EAF:
     .byte W06
     .byte    Cs4
     .byte W06
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N06, Ds4
     .byte W06
     .byte    Gs4
@@ -1387,7 +1396,7 @@ LABEL_080A9EAF:
     .byte W06
     .byte    Cs5
     .byte W06
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, Ds5
     .byte W06
     .byte    Gs5
@@ -1395,7 +1404,7 @@ LABEL_080A9EAF:
     .byte    As5
     .byte W06
 LABEL_080A9F3D:
-    .byte PAN  , 64
+    .byte PAN  , c_v+0
     .byte    N06, Ds4, v100
     .byte W06
     .byte    Fn4
@@ -1491,7 +1500,7 @@ LABEL_080A9F70:
     .byte W06
     .byte    As3, v040
     .byte W06
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N06, Ds5, v100
     .byte W06
     .byte    As4
@@ -1500,7 +1509,7 @@ LABEL_080A9F70:
     .byte W06
     .byte    An4
     .byte W06
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, Cs5
     .byte W06
     .byte    Gs4
@@ -1509,7 +1518,7 @@ LABEL_080A9F70:
     .byte W06
     .byte    Gn4
     .byte W06
-    .byte PAN  , 0
+    .byte PAN  , c_v-64
     .byte    N06, Bn4
     .byte W06
     .byte    Fs4
@@ -1518,7 +1527,7 @@ LABEL_080A9F70:
     .byte W06
     .byte    Fn4
     .byte W06
-    .byte PAN  , 127
+    .byte PAN  , c_v+63
     .byte    N06, An4
     .byte W06
     .byte    En4
@@ -1600,10 +1609,10 @@ LABEL_080A9F70:
     .byte FINE
 
 Track_080AA065:
-    .byte KEYSH, 0
+    .byte KEYSH, mus_red_or_blue_key+0
     .byte VOICE, 28
-    .byte VOL  , 85
-    .byte PAN  , 64
+    .byte VOL  , 85*mus_red_or_blue_mvl/mxv
+    .byte PAN  , c_v+0
     .byte XCMD , xIECV, 40, xIECL, 3
     .byte W96
 LABEL_080AA073:
@@ -1718,11 +1727,11 @@ LABEL_080AA0F7:
     .align 2, 0
 
 global_label mus_red_or_blue
-    .byte 5
-    .byte 0
-    .byte 0
-    .byte 163
-    .word voicegroup021
+    .byte 5 @ NumTrks
+    .byte 0 @ NumBlks
+    .byte mus_red_or_blue_pri @ Priority
+    .byte mus_red_or_blue_rev @Reverb
+    .word mus_red_or_blue_grp
     .word Track_080A96A0
     .word Track_080A9A1A
     .word Track_080A9B8B
