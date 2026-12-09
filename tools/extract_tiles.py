@@ -83,12 +83,13 @@ class TileReader:
                 byteCount = self.readCount
             elif self.readType == 2:
                 byteCount = self.readCount * 4
-            bytesPerTile = (self.bitDepth * self.tileRowCount) * (
-                self.metaTileWidth * self.metaTileHeight
-            )
-            metaCount = byteCount // bytesPerTile
+            metaCount = byteCount // self.getBytesPerMetaTile()
         metaCount = max(metaCount, 1)
         return metaCount
+
+    def getBytesPerMetaTile(self) -> int:
+        bytesPerTile = self.pixelsPerTileRow * self.tileRowCount * self.bitDepth // 8
+        return bytesPerTile * self.metaTileWidth * self.metaTileHeight
 
     def getBytesPerRow(self) -> int:
         return self.bitDepth
@@ -408,7 +409,7 @@ def main():
     v(tileReader.getOutputInfo())
 
     neededBytes = (
-        tileReader.getMetaTileCount() * tileReader.getBytesPerMeta() * args.repeat
+        tileReader.getMetaTileCount() * tileReader.getBytesPerMetaTile() * args.repeat
     )
     if fileOffset + neededBytes > fileSize:
         exit_error(
