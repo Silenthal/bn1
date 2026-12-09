@@ -281,12 +281,11 @@ Metatile position: {indexMetaTileX}, {indexMetaTileY}
             open_file(outPath)
         else:
             padLen = int(log10(len(outDataList))) + 1
+            outDir = outPath.parent / outPath.stem
+            outDir.mkdir(parents=True, exist_ok=True)
             for i in range(len(outDataList)):
-                base = outPath.stem
-                ex = outPath.suffix
                 suffix = f"{{0:0{padLen}}}".format(i)
-                op = Path(base) / Path(suffix + ex)
-                Path(base).mkdir(parents=True, exist_ok=True)
+                op = outDir / (suffix + outPath.suffix)
                 with open(op, mode="wb") as of:
                     w.write(of, outDataList[i])
                 if isWriteConfig:
