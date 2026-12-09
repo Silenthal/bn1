@@ -238,8 +238,8 @@ class TileReader:
                     outData[outOffsetY][outOffsetX + i] = line[i]
             except IndexError:
                 err_msg = f"""Error when writing pixel data: out of range
-X offset calculation: ({indexMetaTileX} * {pixelsPerMetaX}) +  ({indexTileX} * {ppt[0]}) + {indexPixelX}
-X = {outOffsetY}
+X offset calculation: ({indexMetaTileX} * {pixelsPerMetaX}) + ({indexTileX} * {ppt[0]}) + {indexPixelX}
+X = {outOffsetX}
 Y offset calculation: ({indexMetaTileY} * {pixelsPerMetaY}) + ({indexTileY} * {ppt[1]}) + {indexPixelY}
 Y = {outOffsetY}
 Binary offset: {offset}
@@ -247,7 +247,7 @@ Pixel index: {totalPixels}
 Tile index: {totalTiles}
 Metatile index: {totalMetaTiles}
 Pixel position: {indexPixelX}, {indexPixelY}
-Tileile position: {indexTileX}, {indexTileY}
+Tile position: {indexTileX}, {indexTileY}
 Metatile position: {indexMetaTileX}, {indexMetaTileY}
 """
                 exit_error(err_msg)
