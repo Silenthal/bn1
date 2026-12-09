@@ -376,11 +376,19 @@ def main():
     inPath = Path(args.path)
     if not inPath.exists():
         exit_error(f"Couldn't find file {args.path}")
+    if args.repeat <= 0:
+        exit_error("Repeat argument needs to be at least 1.")
     fileOffset = args.offset
     fileSize = inPath.stat().st_size
+    if fileOffset < 0:
+        exit_error(f"File offset {fileOffset} cannot be negative")
     if fileOffset >= fileSize:
-        exit_error(f"File offset {fileOffset} is greater than the size of the file {inPath}")
-    outPath = Path(args.output if args.output else f"tileset_{fileOffset:07X}").with_suffix(".png")
+        exit_error(
+            f"File offset {fileOffset} is greater than the size of the file {inPath}"
+        )
+    outPath = Path(
+        args.output if args.output else f"tileset_{fileOffset:07X}"
+    ).with_suffix(".png")
     tileReader = TileReader()
     tileReader.setBitDepth(args.depth)
     tileReader.setMetaTileWidth(args.meta_tile_width)
@@ -400,8 +408,16 @@ def main():
     # Verbose output detail
     v(tileReader.getOutputInfo())
 
+    neededBytes = (
+        tileReader.getMetaTileCount() * tileReader.getBytesPerMeta() * args.repeat
+    )
+    if fileOffset + neededBytes > fileSize:
+        exit_error(
+            f"Unable to extract {neededBytes} byte(s) of tile data at offset 0x{fileOffset:X} - file not large enough."
+        )
+
     with open(inPath, mode="rb") as inFile:
-        if args.palette_offset:
+        if args.palette_offset is not None:
             tileReader.readPaletteFromFile(inFile, args.palette_offset)
         else:
             tileReader.setDefaultPalette()
