@@ -48,19 +48,13 @@ class TileReader:
         return out
 
     def setMetaTileWidth(self, count: int):
-        if count < 1:
-            self.metaTileWidth = 1
-        self.metaTileWidth = count
+        self.metaTileWidth = max(1, count)
 
     def setMetaTileHeight(self, count: int):
-        if count < 1:
-            self.metaTileHeight = 1
-        self.metaTileHeight = count
+        self.metaTileHeight = max(1, count)
 
     def setMetaWidth(self, width: int):
-        if width < 1:
-            self.metaWidth = 1
-        self.metaWidth = width
+        self.metaWidth = max(1, width)
 
     def setBitDepth(self, bitDepth: int):
         if bitDepth not in [4, 8]:
