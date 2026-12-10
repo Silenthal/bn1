@@ -5,14 +5,16 @@ import os
 import sys
 from math import ceil, log10
 from pathlib import Path
-from typing import BinaryIO, Literal
+from typing import BinaryIO
 
 import png
 from common import auto_int, exit_error, get_short
 from extract_pal import GbaPal
 
+Color = tuple[int, int, int, int]
 
-def open_file(filename):
+
+def open_file(filename: str | Path) -> None:
     if sys.platform == "win32":
         os.startfile(filename)
 
@@ -27,7 +29,7 @@ class TileReader:
         self.bitDepth = 4
         self.pixelsPerTileRow = 8
         self.tileRowCount = 8
-        self.palette: list[tuple[int, int, int, Literal[0, 255]]] = []
+        self.palette: list[Color] = []
         self.setDefaultPalette()
 
     def getOutputInfo(self) -> str:
@@ -47,33 +49,33 @@ class TileReader:
         )
         return out
 
-    def setMetaTileWidth(self, count: int):
+    def setMetaTileWidth(self, count: int) -> None:
         self.metaTileWidth = max(1, count)
 
-    def setMetaTileHeight(self, count: int):
+    def setMetaTileHeight(self, count: int) -> None:
         self.metaTileHeight = max(1, count)
 
-    def setMetaWidth(self, width: int):
+    def setMetaWidth(self, width: int) -> None:
         self.metaWidth = max(1, width)
 
-    def setBitDepth(self, bitDepth: int):
+    def setBitDepth(self, bitDepth: int) -> None:
         if bitDepth not in [4, 8]:
             exit_error("Unable to parse bit depths that aren't 4 or 8")
         self.bitDepth = bitDepth
 
-    def setReadTiles(self, tileCount: int):
+    def setReadTiles(self, tileCount: int) -> None:
         self.readType = 0
         self.readCount = tileCount
 
-    def setReadBytes(self, byteCount: int):
+    def setReadBytes(self, byteCount: int) -> None:
         self.readType = 1
         self.readCount = byteCount
 
-    def setReadWords(self, wordCount: int):
+    def setReadWords(self, wordCount: int) -> None:
         self.readType = 2
         self.readCount = wordCount
 
-    def getMetaTileCount(self):
+    def getMetaTileCount(self) -> int:
         metaCount = 1
         if self.readType == 0:
             metaCount = self.readCount
@@ -114,7 +116,7 @@ class TileReader:
     def getBitDepth(self) -> int:
         return self.bitDepth
 
-    def getPalette(self) -> list[tuple[int, int, int, Literal[0, 255]]]:
+    def getPalette(self) -> list[Color]:
         return self.palette
 
     def getPixelsPerTile(self) -> tuple[int, int]:
@@ -139,20 +141,20 @@ class TileReader:
         pixelsPerOutputY = pixelsPerMetaY * mpo[1]
         return pixelsPerOutputX, pixelsPerOutputY
 
-    def setDefaultPalette(self):
+    def setDefaultPalette(self) -> None:
         colorCount = 1 << self.bitDepth
         scale = 256 // colorCount
         # 1 (2) -> i * 256 (256 /1)
         # 2 (4) -> i * 64 (256 / 4)
         # 4 (16) -> i * 8 (256 / 16)
         # 8 (256) -> i * 1 (256 / 256)
-        pal: list[tuple[int, int, int, Literal[0, 255]]] = [
+        pal: list[Color] = [
             (i * scale, i * scale, i * scale, 0 if i == 0 else 255)
             for i in range(colorCount)
         ]
         self.palette = pal
 
-    def setPaletteFromGbaPal(self, gbaPal: GbaPal):
+    def setPaletteFromGbaPal(self, gbaPal: GbaPal) -> None:
         self.palette = []
         for colR, colG, colB, _ in gbaPal.palette:
             self.palette.append((colR, colG, colB, 0xFF))
@@ -162,12 +164,12 @@ class TileReader:
 
     def readPaletteFromFile(
         self, inFile: BinaryIO, paletteOffset: int, paletteSize: int = 0
-    ):
+    ) -> None:
         bd = self.bitDepth
         colCount = 1 << bd
         if paletteSize > 0:
             colCount = paletteSize
-        pal: list[tuple[int, int, int, Literal[0, 255]]] = []
+        pal: list[Color] = []
         inFile.seek(paletteOffset)
         for _ in range(colCount):
             col = get_short(inFile)
@@ -295,7 +297,7 @@ Metatile position: {indexMetaTileX}, {indexMetaTileY}
         return tc
 
 
-def main():
+def main() -> None:
     parser = argparse.ArgumentParser(
         description="Extract GBA format tilesets from binaries."
     )
@@ -401,7 +403,7 @@ def main():
     else:
         tileReader.setReadTiles(args.meta_tile_count)
 
-    def v(info):
+    def v(info) -> None:
         if args.verbose > 0:
             print(f"{info}\n")
 
