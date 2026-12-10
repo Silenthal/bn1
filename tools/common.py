@@ -23,15 +23,15 @@ def len_int(val: int):
 
 
 def get_int(inFile: BinaryIO) -> int:
-    return struct.unpack("I", inFile.read(4))[0]
+    return struct.unpack("<I", inFile.read(4))[0]
 
 
 def get_short(inFile: BinaryIO) -> int:
-    return struct.unpack("H", inFile.read(2))[0]
+    return struct.unpack("<H", inFile.read(2))[0]
 
 
 def get_sshort(inFile: BinaryIO) -> int:
-    return struct.unpack("h", inFile.read(2))[0]
+    return struct.unpack("<h", inFile.read(2))[0]
 
 
 def get_byte(inFile: BinaryIO) -> int:
@@ -39,17 +39,17 @@ def get_byte(inFile: BinaryIO) -> int:
 
 
 def write_int(outFile: BinaryIO, val: int) -> None:
-    writeVal = struct.pack("I", val & 0xFFFFFFFF)
+    writeVal = struct.pack("<I", val & 0xFFFFFFFF)
     outFile.write(writeVal)
 
 
 def write_short(outFile: BinaryIO, val: int) -> None:
-    writeVal = struct.pack("H", val & 0xFFFF)
+    writeVal = struct.pack("<H", val & 0xFFFF)
     outFile.write(writeVal)
 
 
 def write_sshort(outFile: BinaryIO, val: int) -> None:
-    writeVal = struct.pack("h", val & 0xFFFF)
+    writeVal = struct.pack("<h", val & 0xFFFF)
     outFile.write(writeVal)
 
 
