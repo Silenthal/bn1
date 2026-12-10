@@ -2,6 +2,7 @@
 import argparse
 import json
 import os
+import subprocess
 import sys
 from math import ceil, log10
 from pathlib import Path
@@ -14,9 +15,49 @@ from extract_pal import GbaPal
 Color = tuple[int, int, int, int]
 
 
-def open_file(filename: str | Path) -> None:
+def openFile(filename: str | Path) -> None:
+    p = Path(filename).resolve()
+    if not p.exists():
+        print(f"Could not find file to open: {p}")
+        return
+    path = str(p)
     if sys.platform == "win32":
-        os.startfile(filename)
+        print("Using win")
+        os.startfile(path)
+    elif sys.platform == "darwin":
+        subprocess.run(["open", path], check=False)
+    else:
+        is_wsl = False
+        try:
+            with open("/proc/version", "r") as file:
+                proc = file.readline().lower()
+                if "microsoft" in proc or "wsl" in proc:
+                    is_wsl = True
+        except FileNotFoundError:
+            pass
+        if is_wsl:
+            try:
+                win_path_run = subprocess.run(
+                    ["wslpath", "-w", path],
+                    stdout=subprocess.PIPE,
+                    check=True,
+                    text=True,
+                )
+                win_path = win_path_run.stdout.strip()
+                if win_path:
+                    subprocess.run(["explorer.exe", win_path], check=False)
+                else:
+                    subprocess.run(["xdg-open", path], check=False)
+            except (subprocess.CalledProcessError, FileNotFoundError):
+                subprocess.run(["xdg-open", path], check=False)
+        else:
+            subprocess.run(["xdg-open", path], check=False)
+
+
+def withPngSuffix(path: Path) -> Path:
+    if path.suffix.lower() == ".png":
+        return path
+    return path.with_name(path.name + ".png")
 
 
 class TileReader:
@@ -257,8 +298,17 @@ Metatile position: {indexMetaTileX}, {indexMetaTileY}
             offset += ppt[0]
         return outData
 
+    def writeConfig(self, outPath: Path, tileCount: int) -> None:
+        with open(outPath.with_suffix(".json"), "w", newline="\n") as outJson:
+            outJson.write(json.dumps({"tileCount": tileCount}, indent=4))
+
     def writePng(
-        self, inFile: BinaryIO, outPath: Path, repeat: int = 1, isNoConfig: bool = False
+        self,
+        inFile: BinaryIO,
+        outPath: Path,
+        repeat: int = 1,
+        isNoConfig: bool = False,
+        isOpen: bool = False,
     ) -> int:
         outDataList = []
         for _ in range(repeat):
@@ -279,9 +329,9 @@ Metatile position: {indexMetaTileX}, {indexMetaTileY}
             with open(outPath, mode="wb") as of:
                 w.write(of, outDataList[0])
             if isWriteConfig:
-                with open(outPath.with_suffix(".json"), "w") as outJson:
-                    outJson.write(json.dumps({"tileCount": tc}, indent=4))
-            open_file(outPath)
+                self.writeConfig(outPath, tc)
+            if isOpen:
+                openFile(outPath)
         else:
             padLen = int(log10(len(outDataList))) + 1
             outDir = outPath.parent / outPath.stem
@@ -292,8 +342,7 @@ Metatile position: {indexMetaTileX}, {indexMetaTileY}
                 with open(op, mode="wb") as of:
                     w.write(of, outDataList[i])
                 if isWriteConfig:
-                    with open(op.with_suffix(".json"), "w") as outJson:
-                        outJson.write(json.dumps({"tileCount": tc}, indent=4))
+                    self.writeConfig(op, tc)
         return tc
 
 
@@ -372,6 +421,11 @@ def main() -> None:
         default=0,
         help="Print extra information about the output.",
     )
+    parser.add_argument(
+        "--open",
+        action="store_true",
+        help="Open the output image if only one is extracted.",
+    )
     parser.add_argument("path", type=str, help="The path to the binary.")
     parser.add_argument("offset", type=auto_int, help="The offset into the binary.")
     args = parser.parse_args()
@@ -388,9 +442,9 @@ def main() -> None:
         exit_error(
             f"File offset {fileOffset} is greater than the size of the file {inPath}"
         )
-    outPath = Path(
-        args.output if args.output else f"tileset_{fileOffset:07X}"
-    ).with_suffix(".png")
+    outPath = withPngSuffix(
+        Path(args.output if args.output else f"tileset_{fileOffset:07X}")
+    )
     tileReader = TileReader()
     tileReader.setBitDepth(args.depth)
     tileReader.setMetaTileWidth(args.meta_tile_width)
@@ -403,7 +457,7 @@ def main() -> None:
     else:
         tileReader.setReadTiles(args.meta_tile_count)
 
-    def v(info) -> None:
+    def v(info: str) -> None:
         if args.verbose > 0:
             print(f"{info}\n")
 
@@ -424,7 +478,7 @@ def main() -> None:
         else:
             tileReader.setDefaultPalette()
         inFile.seek(fileOffset)
-        tileReader.writePng(inFile, outPath, args.repeat)
+        tileReader.writePng(inFile, outPath, args.repeat, isOpen=args.open)
 
 
 if __name__ == "__main__":
